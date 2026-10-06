@@ -63,3 +63,4 @@ icon3 Knowledge transfer across agents to build collective intelligence
 - [x] 五张项目图从 80% 放大 20% 至 96%；KernelAgent 第二张训练曲线图仍为 80%。
 - [x] 按最终决定保留 KernelAgent 名称；网页与当前使用的配图均未更名。
 - [x] 在 KernelAgent 的 Scaling 说明下增加“世界上规模最大的 RL 训练智能体之一。”，英文为“One of the world's largest-scale RL-trained agents.”，作为与标题文字对齐的普通段落。
+- [x] FLEX 标题区域提供三个并列 bullet 链接：项目主页、微信推文、arXiv 论文；英文为 Project homepage、Article、Paper，均在新标签页打开。

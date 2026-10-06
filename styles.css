@@ -1747,9 +1747,23 @@ html[data-language="zh"] .lang-en {
   gap: 14px 24px;
 }
 
-.project-homepage {
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 30px;
+  margin: 0;
+  padding-left: 22px;
+  list-style: disc;
   font-size: 22px;
   font-weight: 500;
+  line-height: 1.6;
+}
+
+.project-links li::marker {
+  color: #788ca2;
+}
+
+.project-links a {
   white-space: nowrap;
 }
 
@@ -2388,7 +2402,7 @@ html[data-language="zh"] .portfolio-about .bilingual-stack > .lang-zh {
   .project-details,
   .project-point__description,
   .project-point__heading,
-  .project-homepage,
+  .project-links,
   .projects-intro { font-size: 20px; }
   .project-figure { margin-top: 22px; }
   .keep-together { white-space: normal; }
