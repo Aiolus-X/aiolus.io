@@ -1729,22 +1729,13 @@ html[data-language="zh"] .lang-en {
   border-top: 1px solid var(--portfolio-border);
 }
 
-.project-index {
-  margin: 0 0 16px;
-  color: var(--portfolio-blue);
-  font-family: "Manrope", sans-serif;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.13em;
-}
-
 .project-feature h3 {
   margin: 0;
-  color: var(--portfolio-ink);
+  color: #173b76;
   font-family: "Manrope", sans-serif;
-  font-size: clamp(36px, 4vw, 56px);
-  font-weight: 500;
-  letter-spacing: -0.045em;
+  font-size: clamp(27px, 2.6vw, 36px);
+  font-weight: 650;
+  letter-spacing: -0.035em;
   line-height: 1.2;
 }
 
@@ -1762,22 +1753,79 @@ html[data-language="zh"] .lang-en {
   white-space: nowrap;
 }
 
-.project-tagline,
-.project-statement {
-  max-width: 1100px;
-  margin: 0;
-  color: var(--portfolio-ink);
-  font-size: clamp(20px, 2vw, 26px);
-  line-height: 1.55;
+.project-point {
+  --point-icon-width: 28px;
+  --point-indent: 44px;
+  min-width: 0;
 }
 
-.project-tagline {
-  margin-top: 20px;
+.project-point + .project-point {
+  margin-top: 22px;
+}
+
+.project-point__heading {
+  display: grid;
+  grid-template-columns: var(--point-icon-width) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  margin: 0;
+  color: var(--portfolio-ink);
+  font-size: clamp(18px, 1.6vw, 22px);
+  font-weight: 700;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.project-point__icon {
+  display: block;
+  width: 28px;
+  height: 28px;
+  margin-top: 3px;
+  color: #245f9c;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.project-details {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0 0 var(--point-indent);
+  padding-left: 22px;
+  color: #4a5a6a;
+  font-size: 18px;
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+
+.project-details li::marker {
+  color: #788ca2;
+}
+
+.project-point__description {
+  margin: 8px 0 0 var(--point-indent);
+  color: #4a5a6a;
+  font-size: 19px;
+  line-height: 1.65;
+}
+
+.keep-together {
+  white-space: nowrap;
+}
+
+@media (min-width: 1100px) {
+  .project-point__heading--scaling {
+    font-size: clamp(16px, 1.42vw, 20px);
+    white-space: nowrap;
+  }
 }
 
 .project-figure {
   min-width: 0;
-  margin: 0;
+  width: 80%;
+  margin: 28px auto 0;
 }
 
 .project-figure a {
@@ -1794,10 +1842,6 @@ html[data-language="zh"] .lang-en {
   display: block;
   width: 100%;
   height: auto;
-}
-
-.project-figure + .project-statement {
-  margin-top: 28px;
 }
 
 .portfolio-research {
@@ -2263,6 +2307,34 @@ html[data-language="zh"] .portfolio-about .bilingual-stack > .lang-zh {
   letter-spacing: -0.04em;
 }
 
+.portfolio-scroll .portfolio-projects {
+  border-top: 0;
+}
+
+.portfolio-scroll .portfolio-section__heading--rule {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 18px;
+}
+
+.projects-intro {
+  margin: 0 0 52px;
+  max-width: 1100px;
+  color: #4a5a6a;
+  font-size: clamp(18px, 1.6vw, 22px);
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.portfolio-section__heading--rule::after {
+  flex: 1;
+  min-width: 24px;
+  height: 1px;
+  background: var(--portfolio-border);
+  content: "";
+}
+
 .portfolio-scroll .portfolio-section__heading > p {
   font-size: 18px;
   line-height: 1.65;
@@ -2307,4 +2379,10 @@ html[data-language="zh"] .portfolio-about .bilingual-stack > .lang-zh {
   .profile-facts .fact-value { padding: 0; }
   .portfolio-scroll .portfolio-section { padding: 82px 0 98px; }
   .portfolio-scroll .portfolio-section__heading h2 { font-size: 34px; }
+  .project-point__heading { gap: 12px; }
+  .project-point { --point-indent: 40px; }
+  .project-details { font-size: 17px; }
+  .project-point__description { font-size: 17px; }
+  .project-figure { margin-top: 22px; }
+  .keep-together { white-space: normal; }
 }

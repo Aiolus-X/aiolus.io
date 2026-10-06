@@ -1,0 +1,18 @@
+{
+  "source": "../FLEX-performance.png",
+  "series": ["LLM", "ICL", "Agent", "FLEX"],
+  "panels": [
+    {"domain": "Mathematics", "dataset": "AIME25", "model": "Claude-Sonnet-4", "values": [40.0, 30.0, 50.0, 63.3], "limits": [25, 70]},
+    {"domain": "Mathematics", "dataset": "AIME25", "model": "DeepSeek-V3.1-Terminus", "values": [56.7, 53.3, 60.0, 66.6], "limits": [50, 70]},
+    {"domain": "Mathematics", "dataset": "GSM8k", "model": "GPT-3.5", "values": [80.0, 81.4, 78.5, 83.3], "limits": [77, 85]},
+    {"domain": "Mathematics", "dataset": "GSM8k", "model": "GPT-4", "values": [93.8, 94.2, 94.0, 95.9], "limits": [93, 97]},
+    {"domain": "Mathematics", "dataset": "GSM8k", "model": "Llama-3.2-1B", "values": [74.3, 75.8, 71.0, 80.9], "limits": [69, 84]},
+    {"domain": "Mathematics", "dataset": "GSM8k", "model": "Llama-3.2-3B", "values": [78.4, 78.8, 74.5, 81.1], "limits": [73, 84]},
+    {"domain": "Chemistry", "dataset": "USPTO50k", "model": "GPT-5", "values": [9.0, 14.0, 12.0, 16.0], "limits": [7, 19]},
+    {"domain": "Chemistry", "dataset": "USPTO50k", "model": "Gemini-2.5-Pro", "values": [9.0, 15.0, 12.0, 18.0], "limits": [7, 21]},
+    {"domain": "Chemistry", "dataset": "USPTO50k", "model": "Claude-Sonnet-4.5", "values": [20.0, 24.0, 23.0, 30.0], "limits": [18, 34]},
+    {"domain": "Biology", "dataset": "ProteinGym", "model": "DeepSeek-V3.1-Terminus", "values": [47.9, 48.9, 49.7, 56.8], "limits": [46, 60]},
+    {"domain": "Biology", "dataset": "ProteinGym", "model": "GPT-OSS-120B", "values": [47.7, 49.8, 51.5, 57.3], "limits": [46, 61]},
+    {"domain": "Biology", "dataset": "ProteinGym", "model": "Claude-Sonnet-4", "values": [46.0, 49.8, 50.2, 59.7], "limits": [44, 63]}
+  ]
+}

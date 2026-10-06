@@ -11,7 +11,7 @@
     <title>Aiolus - Welcome to the Era of Aiolution!</title>
     <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon-aiolus.svg?v=2" />
     <link rel="preload" as="image" href="assets/visuals/aiolus-gold-silver-planet-v5.webp" type="image/webp" />
-    <link rel="stylesheet" href="styles.css?v=20260925-project-stories" />
+    <link rel="stylesheet" href="styles.css?v=20261006-project-refresh" />
     <script src="app.js" defer></script>
   </head>
   <body class="intro-active">
@@ -121,7 +121,7 @@
               <img src="assets/aiolus-formal-v1.webp" alt="Zhicheng Cai" width="1024" height="1536" />
               <div class="profile-frame__scan" aria-hidden="true"></div>
             </div>
-            <p class="profile-motto bilingual-stack reveal"><span class="lang-en"><span class="motto-line">Endless Night with No Dawn in Sight,</span><span class="motto-line">Burning Myself as the Guiding Light.</span></span><span class="lang-zh">长夜无明，执我为炬</span></p>
+            <p class="profile-motto bilingual-stack reveal"><span class="lang-en"><span class="motto-line">Endless Night with No Dawn in Sight,</span><span class="motto-line">Burning Myself as the Guiding Light.</span></span></p>
             <div class="profile-copy reveal">
               <h1 id="about-title" class="about-title bilingual-stack"><span class="lang-en">Zhicheng Cai</span><span class="lang-zh">蔡志成</span></h1>
               <p class="profile-lede bilingual-stack">
@@ -135,7 +135,7 @@
                     <img class="affiliation-mark" src="assets/affiliations/tsinghua.ico" alt="" width="36" height="36" aria-hidden="true" />
                     <span class="bilingual-stack">
                       <span class="lang-en">PhD @ <abbr title="Computer Science, Tsinghua University">Tsinghua CS</abbr> · Supervisor: <a href="https://air.tsinghua.edu.cn/en/About_Us/Founding_Dean.htm" target="_blank" rel="noreferrer">Ya-Qin Zhang</a></span>
-                      <span class="lang-zh">清华大学 计算机系博士 · 导师：<a href="https://air.tsinghua.edu.cn/en/About_Us/Founding_Dean.htm" target="_blank" rel="noreferrer">张亚勤</a></span>
+                      <span class="lang-zh">清华大学 计算机系博士 · 导师：<a href="https://air.tsinghua.edu.cn/gyair/csyz.htm" target="_blank" rel="noreferrer">张亚勤</a></span>
                     </span>
                   </span>
                 </li>
@@ -144,8 +144,8 @@
                   <span class="fact-value fact-value--affiliation">
                     <img class="affiliation-mark" src="assets/affiliations/gensi.svg" alt="" width="36" height="36" aria-hidden="true" />
                     <span class="bilingual-stack">
-                      <span class="lang-en"><a href="https://www.gensi-thuair.com/" target="_blank" rel="noreferrer">THU-AIR GenSI-Lab</a> · Supervisor: <a href="https://zhouh.github.io/" target="_blank" rel="noreferrer">Hao Zhou</a></span>
-                      <span class="lang-zh"><a href="https://www.gensi-thuair.com/" target="_blank" rel="noreferrer">清华大学智能产业研究院 GenSI实验室</a> · 导师：<a href="https://zhouh.github.io/" target="_blank" rel="noreferrer">周浩</a></span>
+                      <span class="lang-en"><a href="https://www.gensi-thuair.com/portal_home" target="_blank" rel="noreferrer">THU-AIR GenSI-Lab</a> · Supervisor: <a href="https://zhouh.github.io/" target="_blank" rel="noreferrer">Hao Zhou</a></span>
+                      <span class="lang-zh"><a href="https://www.gensi-thuair.com/portal_home" target="_blank" rel="noreferrer">清华大学智能产业研究院 GenSI实验室</a> · 导师：<a href="https://zhouh.github.io/" target="_blank" rel="noreferrer">周浩</a></span>
                     </span>
                   </span>
                 </li>
@@ -170,78 +170,96 @@
 
           <div class="portfolio-scroll">
             <section id="projects" class="portfolio-section portfolio-projects">
-              <div class="portfolio-section__heading reveal">
-                <h2><span class="lang-en">Project Highlights</span><span class="lang-zh">项目精选</span></h2>
+              <div class="portfolio-section__heading portfolio-section__heading--rule reveal">
+                <h2><span class="lang-en">Project Highlights</span><span class="lang-zh">代表项目</span></h2>
               </div>
+              <p class="projects-intro reveal"><span class="lang-en">Solving real-world problems through meticulously crafted, elegant, and scalable engineering.</span><span class="lang-zh">用精益求精、简洁优雅、可规模化的工程方案，解决真实世界的问题。</span></p>
               <article class="project-feature" aria-labelledby="kernelagent-title">
                 <header class="project-feature__header reveal">
-                  <p class="project-index">SEED HORIZON-RL</p>
                   <h3 id="kernelagent-title">KernelAgent</h3>
-                  <p class="project-tagline">
-                    <span class="lang-en">Advancing High-performance GPU Kernels Generation with Large-scale Agentic RL System</span>
-                    <span class="lang-zh">通过大规模 Agentic RL 系统推进高性能 GPU Kernel 生成</span>
-                  </p>
                 </header>
-                <figure class="project-figure reveal">
-                  <a href="assets/kernelagent-loop.png" target="_blank" rel="noreferrer">
-                    <img src="assets/kernelagent-loop.png" alt="KernelAgent agent loop diagram" width="2860" height="768" loading="lazy" decoding="async" />
-                  </a>
-                </figure>
-                <p class="project-statement reveal">
-                  <span class="lang-en">Scaling Agentic RL to a 1T LLM with 300 turns, 256K context trained on 1,024 GPUs over 150 steps.</span>
-                  <span class="lang-zh">在 1,024 张 GPU 上进行 150 步训练，将 Agentic RL 扩展至 1T LLM、300 轮交互与 256K 上下文。</span>
-                </p>
-                <figure class="project-figure reveal">
-                  <a href="assets/kernelagent-scaling.png" target="_blank" rel="noreferrer">
-                    <img src="assets/kernelagent-scaling.png" alt="KernelAgent RL scaling curve" width="2660" height="1230" loading="lazy" decoding="async" />
-                  </a>
-                </figure>
-                <p class="project-statement reveal">
-                  <span class="lang-en">Achieving world-leading GPU kernel generation performance.</span>
-                  <span class="lang-zh">取得世界领先的 GPU Kernel 生成性能。</span>
-                </p>
-                <figure class="project-figure reveal">
-                  <a href="assets/kernelagent-performance.png" target="_blank" rel="noreferrer">
-                    <img src="assets/kernelagent-performance.png" alt="KernelAgent GPU kernel generation performance compared with other models" width="3803" height="1460" loading="lazy" decoding="async" />
-                  </a>
-                </figure>
+                <section class="project-point reveal" aria-labelledby="kernelagent-system">
+                  <h4 id="kernelagent-system" class="project-point__heading">
+                    <svg class="project-point__icon" aria-hidden="true"><use href="assets/project-icons.svg#chip" /></svg>
+                    <span><span class="lang-en">Advancing High-performance GPU Kernels Generation with Large-scale Agentic RL System</span><span class="lang-zh">通过大规模 Agentic RL 系统推进高性能 GPU Kernel 生成</span></span>
+                  </h4>
+                  <ul class="project-details">
+                    <li><span class="lang-en">A reliable sandbox with isolated workspaces and rubric-based GRM safeguards against reward hacking.</span><span class="lang-zh">可靠的沙箱环境，结合隔离工作空间与基于评分准则的 GRM 防护，抵御奖励黑客行为。</span></li>
+                    <li><span class="lang-en">A stable and effective RL training framework, combining Ratchet-raw process rewards with a suite of stabilization techniques.</span><span class="lang-zh">稳定高效的强化学习训练框架，将 Ratchet-raw 过程奖励与一系列训练稳定化技术相结合。</span></li>
+                    <li><span class="lang-en">High-throughput infrastructure based on fully asynchronous rollouts and multi-token prediction.</span><span class="lang-zh">基于全异步 rollout 与多 token 预测的高吞吐基础设施。</span></li>
+                  </ul>
+                  <figure class="project-figure">
+                    <a href="assets/kernelagent-loop.png" target="_blank" rel="noreferrer"><img src="assets/kernelagent-loop.png" alt="KernelAgent agent loop diagram" width="2860" height="768" loading="lazy" decoding="async" /></a>
+                  </figure>
+                </section>
+                <section class="project-point reveal" aria-labelledby="kernelagent-scale">
+                  <h4 id="kernelagent-scale" class="project-point__heading project-point__heading--scaling">
+                    <svg class="project-point__icon" aria-hidden="true"><use href="assets/project-icons.svg#scale" /></svg>
+                    <span><span class="lang-en">Scaling Agentic RL to a 1T LLM with 300 turns, 256K context trained on 1,024 GPUs over 150 steps.</span><span class="lang-zh">在 1,024 张 GPU 上训练 150 步，将 Agentic RL 扩展至 1T LLM、300 轮交互与 256K 上下文。</span></span>
+                  </h4>
+                  <figure class="project-figure">
+                    <a href="assets/kernelagent-scaling.png" target="_blank" rel="noreferrer"><img src="assets/kernelagent-scaling.png" alt="KernelAgent RL scaling curve" width="2660" height="1230" loading="lazy" decoding="async" /></a>
+                  </figure>
+                </section>
+                <section class="project-point reveal" aria-labelledby="kernelagent-results">
+                  <h4 id="kernelagent-results" class="project-point__heading">
+                    <svg class="project-point__icon" aria-hidden="true"><use href="assets/project-icons.svg#performance" /></svg>
+                    <span><span class="lang-en">Achieving world-leading GPU kernel generation performance</span><span class="lang-zh">取得世界领先的 GPU Kernel 生成性能</span></span>
+                  </h4>
+                  <p class="project-point__description"><span class="lang-en">Accomplish in two hours the kernel optimization that takes human experts several days.</span><span class="lang-zh">仅用两小时，完成需要人类专家数天才能完成的 Kernel 优化。</span></p>
+                  <figure class="project-figure">
+                    <a href="assets/project-refresh/kernelagent-performance-branded-v2.png" target="_blank" rel="noreferrer"><img src="assets/project-refresh/kernelagent-performance-branded-v2.png" alt="KernelAgent GPU kernel generation performance, with Aiolus marks above KernelAgent bars" width="3803" height="1460" loading="lazy" decoding="async" /></a>
+                  </figure>
+                </section>
               </article>
 
               <article class="project-feature" aria-labelledby="flex-title">
                 <header class="project-feature__header reveal">
-                  <p class="project-index">FLEX</p>
                   <div class="project-title-row">
-                    <h3 id="flex-title">Forward Learning from Experience</h3>
+                    <h3 id="flex-title">Continuous Agentic Evolving with FLEX</h3>
                     <a class="project-homepage" href="https://flex-gensi-thuair.github.io/" target="_blank" rel="noreferrer"><span class="lang-en">Project homepage ↗</span><span class="lang-zh">项目主页 ↗</span></a>
                   </div>
-                  <p class="project-tagline">
-                    <span class="lang-en">FLEX introduces a new learning paradigm for AI, fundamentally overturning the traditional model-training framework based on gradient backpropagation. It enables agents to continuously self-evolve through experience, taking a step toward artificial general intelligence (AGI).</span>
-                    <span class="lang-zh">FLEX 是 AI 全新学习范式，彻底颠覆了依赖梯度反向传播的传统模型训练框架，让智能体通过“经验”进行持续的自我进化，朝着通用人工智能（AGI）迈进了一步。</span>
-                  </p>
                 </header>
-                <figure class="project-figure reveal">
-                  <a href="assets/FLEX-loop.png" target="_blank" rel="noreferrer">
-                    <img src="assets/FLEX-loop.png" alt="FLEX iterative refinement and experience library loop" width="1964" height="564" loading="lazy" decoding="async" />
-                  </a>
-                </figure>
-                <p class="project-statement reveal">
-                  <span class="lang-en">Continuous self-evolution during deployment.</span>
-                  <span class="lang-zh">在部署中持续自进化。</span>
-                </p>
-                <figure class="project-figure reveal">
-                  <a href="assets/FLEX-performance.png" target="_blank" rel="noreferrer">
-                    <img src="assets/FLEX-performance.png" alt="FLEX performance on mathematics, chemistry, and biology tasks" width="1792" height="602" loading="lazy" decoding="async" />
-                  </a>
-                </figure>
-                <p class="project-statement reveal">
-                  <span class="lang-en">Knowledge transfer across agents to build collective intelligence.</span>
-                  <span class="lang-zh">智能体之间的知识迁移，构建群体智能。</span>
-                </p>
-                <figure class="project-figure reveal">
-                  <a href="assets/FLEX-3.png" target="_blank" rel="noreferrer">
-                    <img src="assets/FLEX-3.png" alt="Agents learn, inherit, and apply shared experience" width="2008" height="724" loading="lazy" decoding="async" />
-                  </a>
-                </figure>
+                <section class="project-point reveal" aria-labelledby="flex-paradigm">
+                  <h4 id="flex-paradigm" class="project-point__heading">
+                    <svg class="project-point__icon" aria-hidden="true"><use href="assets/project-icons.svg#explore" /></svg>
+                    <span><span class="lang-en">FLEX (Forward Learning from Experience) introduces a new learning paradigm for AI</span><span class="lang-zh">FLEX（Forward Learning from Experience）提出 AI 全新学习范式</span></span>
+                  </h4>
+                  <ul class="project-details">
+                    <li><span class="lang-en">It enables agents to continuously self-evolve through experience, fundamentally overturning the traditional model-training framework based on gradient backpropagation and taking a step toward <span class="keep-together">artificial general intelligence (AGI).</span></span><span class="lang-zh">让智能体通过经验持续自我进化，突破依赖梯度反向传播的传统模型训练框架，向通用人工智能（AGI）迈进一步。</span></li>
+                  </ul>
+                  <figure class="project-figure">
+                    <a href="assets/project-refresh/FLEX-loop-refined-v2.webp" target="_blank" rel="noreferrer"><img src="assets/project-refresh/FLEX-loop-refined-v2.webp" alt="FLEX refinement loop: experience library, actor, trajectories, critic, evaluations, collected experiences and updater" width="2171" height="724" loading="lazy" decoding="async" /></a>
+                  </figure>
+                </section>
+                <section class="project-point reveal" aria-labelledby="flex-deployment">
+                  <h4 id="flex-deployment" class="project-point__heading">
+                    <svg class="project-point__icon" aria-hidden="true"><use href="assets/project-icons.svg#evolve" /></svg>
+                    <span><span class="lang-en">Continuous self-evolution for performance enhancement during deployment</span><span class="lang-zh">在部署中持续自进化，提升任务表现</span></span>
+                  </h4>
+                  <ul class="project-details">
+                    <li><span class="lang-en">Olympiad-level mathematics: enhance agent performance from <strong>40% to 63%</strong> on AIME25.</span><span class="lang-zh">奥赛级数学：在 AIME25 上将智能体表现从 <strong>40% 提升至 63%</strong>。</span></li>
+                    <li><span class="lang-en">Chemical retrosynthesis: enhance agent performance from <strong>14% to 24%</strong> on USPTO50k.</span><span class="lang-zh">化学逆合成：在 USPTO50k 上将智能体表现从 <strong>14% 提升至 24%</strong>。</span></li>
+                    <li><span class="lang-en">Protein fitness prediction: enhance agent performance from <strong>46% to 60%</strong> on ProteinGym.</span><span class="lang-zh">蛋白质适应度预测：在 ProteinGym 上将智能体表现从 <strong>46% 提升至 60%</strong>。</span></li>
+                    <li><span class="lang-en">Substantial improvements in reasoning and knowledge utilization.</span><span class="lang-zh">显著提升推理与知识运用能力。</span></li>
+                  </ul>
+                  <figure class="project-figure">
+                    <a href="assets/project-refresh/FLEX-performance-verified-v2.png" target="_blank" rel="noreferrer"><img src="assets/project-refresh/FLEX-performance-verified-v2.webp" alt="FLEX performance on twelve mathematics, chemistry and biology model-task pairs" width="3780" height="1296" loading="lazy" decoding="async" /></a>
+                  </figure>
+                </section>
+                <section class="project-point reveal" aria-labelledby="flex-transfer">
+                  <h4 id="flex-transfer" class="project-point__heading">
+                    <svg class="project-point__icon" aria-hidden="true"><use href="assets/project-icons.svg#network" /></svg>
+                    <span><span class="lang-en">Knowledge transfer across agents to build collective intelligence</span><span class="lang-zh">跨智能体知识迁移，构建群体智能</span></span>
+                  </h4>
+                  <ul class="project-details">
+                    <li><span class="lang-en">The experience library is portable and reusable. It can be seamlessly transferred across different agents, enabling two powerful effects that transcend traditional model boundaries.</span><span class="lang-zh">经验库具备可迁移、可复用的特性，可在不同智能体之间无缝传递，带来超越传统模型边界的两种强大效应。</span></li>
+                    <li><span class="lang-en">These inheritance properties open a path to universal experience libraries: reusable knowledge modules that enhance entire AI ecosystems without individual training, enabling a collaborative intelligence paradigm.</span><span class="lang-zh">这种继承能力为通用经验库开辟道路：通过可复用的知识模块，无需逐一训练即可增强整个 AI 生态，形成协作智能范式。</span></li>
+                  </ul>
+                  <figure class="project-figure">
+                    <a href="assets/project-refresh/FLEX-transfer-refined-v2.webp" target="_blank" rel="noreferrer"><img src="assets/project-refresh/FLEX-transfer-refined-v2.webp" alt="Learn from experience, transfer a portable experience library, and apply shared knowledge across agents" width="2171" height="724" loading="lazy" decoding="async" /></a>
+                  </figure>
+                </section>
               </article>
             </section>
 
