@@ -24,7 +24,7 @@ blog链接：https://www.gensi-thuair.com/portal/blogdetail/RIPO
 GPPO
 Generalized Proximal Policy Optimization: Unify LLM RL Algorithms from the Perspective of Divergence
  理论突破：证明广义 f-divergence trust region 理论，为任意 f-divergence 约束的策略性能单调递增建立理论保障。
- 范式创新：提出广义近邻策略优化，从散度视角统一 GRPO、DAPO、DPPO、RIPO 等主流 LLM RL 算法，构建
+ 范式创新：提出广义近段策略优化，从散度视角统一 GRPO、DAPO、DPPO、RIPO 等主流 LLM RL 算法，构建
 {divergence × estimator}的算法设计范式。 进一步证明， 不同 f-divergence 诱导出不同几何结构与策略更新 dynamics。
  SOTA 性能：在数学推理和代码生成任务中，最优 GPPO 实例相比 GRPO 分别提升 50%和 14%，取得 SOTA 性能。
 GPPO图
@@ -54,3 +54,10 @@ TAPO图
 - [x] 在 1440、1024、768、390px 宽度检查中英文、标题层级、9 条贡献、3 张图片、4 个 RIPO 链接、字体现有基准及横向溢出；Intro / About / Projects 正文保持不变。
 
 第 5、6 项尚未勾选，是因为具体研究工作尚待提供；当前版式与板块已就绪。
+
+## 后续标题调整
+
+- [x] RIPO 标题改为 `RIPO: Riemannian Isometric Policy Optimization` / `RIPO：黎曼等距策略优化`。
+- [x] GPPO 标题改为 `GPPO: Generalized Proximal Policy Optimization` / `GPPO：广义近段策略优化`，中文正文的方法名同步。
+- [x] TAPO 标题改为 `TAPO: Trajectory-Aware Policy Optimization` / `TAPO：轨迹感知策略优化`。
+- [x] 三项副标题删去重复的方法全称，保留各自的研究问题描述；中英文同步。

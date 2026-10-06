@@ -281,7 +281,7 @@
                 <article class="research-work" aria-labelledby="ripo-title">
                   <header class="research-work__header reveal">
                     <div class="project-title-row">
-                      <h4 id="ripo-title" class="research-work__title">RIPO</h4>
+                      <h4 id="ripo-title" class="research-work__title"><span class="lang-en">RIPO: Riemannian Isometric Policy Optimization</span><span class="lang-zh">RIPO：黎曼等距策略优化</span></h4>
                       <ul class="project-links">
                         <li><a href="https://x.com/AiolusZero/status/2080173549793522173" target="_blank" rel="noreferrer">Twitter ↗</a></li>
                         <li><a href="https://mp.weixin.qq.com/s/iPiVXZCksfcDmEkJ0ad8-g" target="_blank" rel="noreferrer"><span class="lang-en">Article ↗</span><span class="lang-zh">推文链接 ↗</span></a></li>
@@ -289,7 +289,7 @@
                         <li><a href="https://www.gensi-thuair.com/portal/blogdetail/RIPO" target="_blank" rel="noreferrer"><span class="lang-en">Blog ↗</span><span class="lang-zh">博客 ↗</span></a></li>
                       </ul>
                     </div>
-                    <p class="research-work__subtitle"><span class="lang-en">Beyond Euclidean Clipping: Overcoming Exploration Collapse in LLM RL via Riemannian Isometric Policy Optimization</span><span class="lang-zh">超越欧几里得裁剪：通过黎曼等距策略优化克服大模型强化学习的探索性崩溃</span></p>
+                    <p class="research-work__subtitle"><span class="lang-en">Beyond Euclidean Clipping: Overcoming Exploration Collapse in LLM RL</span><span class="lang-zh">超越欧几里得裁剪：克服大模型强化学习的探索性崩溃</span></p>
                   </header>
                   <ul class="research-contributions reveal">
                     <li><span class="lang-en"><strong>Theoretical breakthrough:</strong> Addresses a decade-old foundational flaw in PPO. It reveals, from first principles, that the geometric mismatch between PPO's implicit Euclidean metric and the underlying Riemannian manifold is the root cause of exploration collapse in LLM RL.</span><span class="lang-zh"><strong>理论突破：</strong>攻克强化学习基石算法 PPO 长达十年的底层逻辑缺陷。首次从理论本质上揭示，PPO 隐式采用的欧几里得度量与实际黎曼流形之间存在几何失配，是导致大模型强化学习“探索性崩溃”的根本原因。</span></li>
@@ -303,12 +303,12 @@
 
                 <article class="research-work" aria-labelledby="gppo-title">
                   <header class="research-work__header reveal">
-                    <h4 id="gppo-title" class="research-work__title">GPPO</h4>
-                    <p class="research-work__subtitle"><span class="lang-en">Generalized Proximal Policy Optimization: Unify LLM RL Algorithms from the Perspective of Divergence</span><span class="lang-zh">广义近邻策略优化：从散度视角统一大模型强化学习算法</span></p>
+                    <h4 id="gppo-title" class="research-work__title"><span class="lang-en">GPPO: Generalized Proximal Policy Optimization</span><span class="lang-zh">GPPO：广义近段策略优化</span></h4>
+                    <p class="research-work__subtitle"><span class="lang-en">Unify LLM RL Algorithms from the Perspective of Divergence</span><span class="lang-zh">从散度视角统一大模型强化学习算法</span></p>
                   </header>
                   <ul class="research-contributions reveal">
                     <li><span class="lang-en"><strong>Theoretical breakthrough:</strong> Proves a generalized f-divergence trust-region theory, establishing monotonic policy-improvement guarantees under arbitrary f-divergence constraints.</span><span class="lang-zh"><strong>理论突破：</strong>证明广义 f-divergence trust region 理论，为任意 f-divergence 约束下的策略性能单调递增建立理论保障。</span></li>
-                    <li><span class="lang-en"><strong>Paradigm innovation:</strong> Introduces Generalized Proximal Policy Optimization, unifying GRPO, DAPO, DPPO, RIPO, and other LLM RL algorithms through a <strong>{divergence × estimator}</strong> design space. It further proves that different f-divergences induce distinct geometries and policy-update dynamics.</span><span class="lang-zh"><strong>范式创新：</strong>提出广义近邻策略优化，从散度视角统一 GRPO、DAPO、DPPO、RIPO 等主流 LLM RL 算法，构建 <strong>{divergence × estimator}</strong> 的算法设计范式。进一步证明，不同 f-divergence 诱导出不同几何结构与策略更新 dynamics。</span></li>
+                    <li><span class="lang-en"><strong>Paradigm innovation:</strong> Introduces Generalized Proximal Policy Optimization, unifying GRPO, DAPO, DPPO, RIPO, and other LLM RL algorithms through a <strong>{divergence × estimator}</strong> design space. It further proves that different f-divergences induce distinct geometries and policy-update dynamics.</span><span class="lang-zh"><strong>范式创新：</strong>提出广义近段策略优化，从散度视角统一 GRPO、DAPO、DPPO、RIPO 等主流 LLM RL 算法，构建 <strong>{divergence × estimator}</strong> 的算法设计范式。进一步证明，不同 f-divergence 诱导出不同几何结构与策略更新 dynamics。</span></li>
                     <li><span class="lang-en"><strong>State-of-the-art performance:</strong> The best GPPO instances improve over GRPO by <strong>50%</strong> on mathematical reasoning and <strong>14%</strong> on code generation, achieving state-of-the-art results.</span><span class="lang-zh"><strong>SOTA 性能：</strong>在数学推理和代码生成任务中，最优 GPPO 实例相比 GRPO 分别提升 <strong>50%</strong> 和 <strong>14%</strong>，取得 SOTA 性能。</span></li>
                   </ul>
                   <figure class="project-figure reveal">
@@ -318,8 +318,8 @@
 
                 <article class="research-work" aria-labelledby="tapo-title">
                   <header class="research-work__header reveal">
-                    <h4 id="tapo-title" class="research-work__title">TAPO</h4>
-                    <p class="research-work__subtitle"><span class="lang-en">Trajectory-Aware Policy Optimization: Closing the State Distribution Gap in Long-Horizon LLM RL</span><span class="lang-zh">轨迹感知策略优化：弥合长程大模型强化学习中的状态分布差距</span></p>
+                    <h4 id="tapo-title" class="research-work__title"><span class="lang-en">TAPO: Trajectory-Aware Policy Optimization</span><span class="lang-zh">TAPO：轨迹感知策略优化</span></h4>
+                    <p class="research-work__subtitle"><span class="lang-en">Closing the State Distribution Gap in Long-Horizon LLM RL</span><span class="lang-zh">弥合长程大模型强化学习中的状态分布差距</span></p>
                   </header>
                   <ul class="research-contributions reveal">
                     <li><span class="lang-en"><strong>Theoretical breakthrough:</strong> Reveals how policy shift accumulates along trajectories in long-horizon LLM RL, causing a state-distribution mismatch. It derives the corresponding correction term in the off-policy gradient, exposing the limitations of GRPO and GSPO, which account only for token- or sequence-level policy shift.</span><span class="lang-zh"><strong>理论突破：</strong>首次揭示长程 LLM RL 中策略偏移沿轨迹累积并造成状态分布失配的关键问题，推导 Off-Policy Gradient 中对应的理论分布校正项，揭示现有 GRPO、GSPO 等方法仅考虑 token/sequence-level policy shift 的局限性。</span></li>
