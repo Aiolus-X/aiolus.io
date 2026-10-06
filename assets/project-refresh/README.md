@@ -7,7 +7,7 @@
 - `FLEX-performance-verified-v2.webp` and `.png`: deterministic matplotlib chart using all 48 original values in `flex-performance-data.json`. Run `python3 scripts/render_flex_performance.py` from the repository root to reproduce it. The original plot uses truncated axes; the redraw keeps explicit, readable per-panel limits.
 - `kernelagent-performance-branded-v2.png`: original `../kernelagent-performance.png` with ten small Aiolus marks. A pixel-difference check confirms every pixel outside the ten logo rectangles is unchanged.
 
-All six on-page figures use 80% of the project column width. Original source images remain in `assets/`; figure links open full-resolution files.
+Five on-page figures use 96% of the project column width (20% larger than the prior 80%). The KernelAgent training curve stays at 80%, per the user's exception. Original source images remain in `assets/`; figure links open full-resolution files.
 
 ## Verification and discarded drafts
 
@@ -21,7 +21,7 @@ Each logo occupies 76 × 33 pixels starting at (x − 38, y − 89), using the c
 No axis, value label, or bar was moved or redrawn.
 
 FLEX source data and model labels were transcribed from the supplied `FLEX-performance.png`.
-The page's user-supplied USPTO50k statement “14% to 24%” does not match a source LLM→FLEX pair; this remains flagged in `modification.md`. The chart data were not altered to fit the claim.
+The user confirmed the USPTO50k statement as “20% to 30%” on 2026-10-06. Both language versions now match the Claude-Sonnet-4.5 LLM→FLEX pair; chart data remain unchanged.
 
 ## Native imagegen prompts
 

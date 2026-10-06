@@ -26,11 +26,11 @@ icon3 Achieving world-leading GPU kernel generation performance
 
 Continuous Agentic Evolving with FLEX
 icon1 FLEX (Forward Learning from Experience) introduces a new learning paradigm for AI
-* It enables agents to continuously self-evolve through experience, fundamentally overturning the traditional model-training framework based on gradient backpropagation, taking a step toward artificial general intelligence (AGI).
+（按后续确认删除此项下的补充 bullet。）
 
 icon2 Continuous self-evolution for performance enhancement during deployment
 * Olympiad-level mathematics: enhance the agent performance from 40% to 63% on AIME25
-* Chemical retrosynthesis: enhance the agent performance from 14% to 24% on USPTO50k
+* Chemical retrosynthesis: enhance the agent performance from 20% to 30% on USPTO50k
 * Protein fitness prediction: enhance the agent performance from 46% to 60% on ProteinGym
 * Exhibiting great enhancement in reasoning and knowledge leverage.
 
@@ -46,12 +46,18 @@ icon3 Knowledge transfer across agents to build collective intelligence
 - [x] 补充总领句：用精益求精、简洁优雅、可规模化的工程方案，解决真实世界的问题。英文：Solving real-world problems through meticulously crafted, elegant, and scalable engineering.
 - 标题采用 `Project Highlights / 代表项目`；项目名采用小一档深蓝色。
 - 中文 slogan 已移除，英文保留；切换语言时简介区域仍保持稳定。
-- 图 1–6 的显示宽度均为原来的 80%；桌面宽度 ≥ 1100px 时 Scaling 标题单行，手机自然换行以避免溢出。
+- 初版将图 1–6 缩至 80%；按后续要求，除 KernelAgent 训练曲线保留 80% 外，其余五图放大 20% 至 96%。桌面宽度 ≥ 1100px 时 Scaling 标题单行，手机自然换行以避免溢出。
 - 第 5、8 项已最后完成：KernelAgent 图在 10 个对应柱子上添加原版 Logo，叠加范围之外的原始图像像素完全不变；FLEX 两张流程图由内置 imagegen 重新生成，性能图按原图 48 个数值使用 matplotlib 精确重绘。原图均保留。
 - 配图、生成提示词与数据说明见 `assets/project-refresh/README.md`；性能图可通过 `python3 scripts/render_flex_performance.py` 复现。
-- 已在 1440、1280、1100、768、390px 宽度检查中英文布局：标题层级、加粗图标说明、分点数量、80% 配图宽度、桌面单行 Scaling、简介切换稳定性及图像加载均通过。
+- 已在 1440、1280、1100、768、390px 宽度检查中英文布局：标题层级、加粗图标说明、分点数量、五图 96%／训练曲线 80% 的配图宽度、与简介一致的正文字号、桌面单行 Scaling、简介切换稳定性及图像加载均通过。
 
-## 待确认的内容（不影响已按要求实现的文案）
+## 后续确认与调整（2026-10-06）
 
-- [ ] 化学逆合成正文 `14% → 24%` 与提供的图不对应：图中 GPT-5 为 9→16，Gemini-2.5-Pro 为 9→18，Claude-Sonnet-4.5 为 20→30（LLM→FLEX）。正文先按用户提供的数据保留，图中实验数值不擅自更改。
-- [ ] 新指定的 GenSI 地址 `https://www.gensi-thuair.com/portal_home` 已用于中英文链接；2026-10-06 本环境访问返回 HTTP 404，需站点恢复或提供正确路由后复核。
+- [x] 用户确认化学逆合成为 `20% → 30%`；中英文正文同步修正，与 Claude-Sonnet-4.5 的 LLM→FLEX 数据一致，原图数据无须更改。
+- [x] 用户确认 GenSI 地址 `https://www.gensi-thuair.com/portal_home` 无需调整，中英文保留该地址。本环境先前的 HTTP 404 仅作为访问记录，不代表此次重新验证成功。
+- [x] 交换 KernelAgent 第二、第三点的图标样式，正文与配图顺序保持不变。
+- [x] 删除 FLEX 第一点下方的补充 bullet，保留该点标题与流程图；中英文同步。
+- [x] 项目正文、分点、说明文字与个人简介统一字号：桌面 22px、手机 20px；Scaling 长标题在较窄桌面按 20–22px 适配以保持单行。
+- [x] KernelAgent 和 FLEX 项目标题增大至最高 40px，仍小于 Project Highlights 一级栏目标题。
+- [x] 五张项目图从 80% 放大 20% 至 96%；KernelAgent 第二张训练曲线图仍为 80%。
+- [x] 按最终决定保留 KernelAgent 名称；网页与当前使用的配图均未更名。
