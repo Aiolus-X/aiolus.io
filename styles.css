@@ -1903,6 +1903,14 @@ html[data-language="zh"] .lang-en {
   margin: 22px 0 0;
 }
 
+.research-impact p {
+  margin: 0;
+}
+
+.research-impact p + p {
+  margin-top: 14px;
+}
+
 .research-overview li::marker,
 .research-contributions li::marker {
   color: #788ca2;
