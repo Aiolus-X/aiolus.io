@@ -5,7 +5,7 @@
 - [x] 1.整体排版和Project Highlights保持一致
 - [x] 2.下面加两句总领句：
 * Research taste：Driven by first principles, grounded in theory. Propose Simple and effective methodologies.
-* 学术成就：在 TPAMI，TNNLS，ICML，NIPS，CVPR，AAAI 等国际顶级学术期刊/会议发表 10+一作论文
+* 学术成果：在 TPAMI，TNNLS，ICML，NIPS，CVPR，AAAI 等国际顶级学术期刊/会议发表 10+一作论文
 - [x] 3.其他乱七八糟的都删掉，然后和KernelAgent，FLEX一样，分三个板块：LLM Reinforcement Learning，Implicit Neural Representation，Neural Architecture Design；对应的中文是：大模型强化学习，隐式神经表示，神经架构设计
 - [x] 4.LLM RL这个部分主要介绍这几个工作：
 RIPO
@@ -45,7 +45,7 @@ TAPO图
 ## 执行记录（2026-10-06）
 
 - [x] Research 采用与 Project Highlights 一致的章节横线、深蓝方向标题、正文与链接样式。
-- [x] 顶部使用研究理念与学术成就两条总领句；中英文同步，会议名称使用 NeurIPS（原 NIPS）。
+- [x] 顶部使用研究理念与学术成果两条总领句；中英文同步，会议名称使用 NeurIPS（原 NIPS）。
 - [x] 移除原来的引号、数字卡片、主题标签与占位研究介绍。
 - [x] LLM Reinforcement Learning / 大模型强化学习下按 RIPO → GPPO → TAPO 排列，每项包含副标题、三条贡献与原始配图；正文按本文件提供的内容编写及翻译。
 - [x] RIPO 的 Twitter、微信推文、OpenReview 论文、Blog 四个链接完整保留并在新标签页打开；默认无下划线，悬停或键盘聚焦时显示提示。GPPO / TAPO 未添加未提供的外部链接。
