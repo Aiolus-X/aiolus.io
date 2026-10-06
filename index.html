@@ -11,7 +11,7 @@
     <title>Aiolus - Welcome to the Era of Aiolution!</title>
     <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon-aiolus.svg?v=2" />
     <link rel="preload" as="image" href="assets/visuals/aiolus-gold-silver-planet-v5.webp" type="image/webp" />
-    <link rel="stylesheet" href="styles.css?v=20261006-flex-links" />
+    <link rel="stylesheet" href="styles.css?v=20261006-research-highlights" />
     <script src="app.js" defer></script>
   </head>
   <body class="intro-active">
@@ -267,14 +267,79 @@
             </section>
 
             <section id="research" class="portfolio-section portfolio-research">
-          <div class="portfolio-section__heading reveal">
-            <h2><span class="lang-en">Research Highlights</span><span class="lang-zh">研究精选</span></h2>
-            <p><span class="lang-en">First principles, clear abstractions, and methods that stay simple enough to matter.</span><span class="lang-zh">从第一性原理出发，保持清晰抽象，让方法足够简单，也足够有效。</span></p>
-          </div>
-          <div class="research-grid">
-            <div class="research-principles reveal"><span class="research-principles__mark">“</span><h3><span class="lang-en">Research<br /><em>taste.</em></span><span class="lang-zh">研究<br /><em>品味。</em></span></h3><p><span class="lang-en">Driven by first principles, grounded in theory.<br />Simple and effective methodologies.</span><span class="lang-zh">由第一性原理驱动，以理论为根基。<br />追求简单而有效的方法。</span></p><div class="research-stat"><strong>10+</strong><span class="lang-en">first-author papers in TPAMI, ICML, CVPR, AAAI, TNNLS & more</span><span class="lang-zh">篇一作论文发表于 TPAMI、ICML、CVPR、AAAI、TNNLS 等</span></div></div>
-            <div class="research-topics reveal"><p class="fact-label lang-en">Current topics</p><p class="fact-label lang-zh">研究主题</p><div class="topic-list"><span>LLM RL</span><span>Self-Evolving Agent</span><span>Implicit Neural Representation</span><span>Neural Architecture Design</span></div><p class="research-note"><span class="lang-en">I am interested in the loop where a model observes, acts, receives feedback, and becomes better — without losing reliability along the way.</span><span class="lang-zh">我关注这样的循环：模型观察、行动、获得反馈并持续变强，同时始终保持可靠。</span></p></div>
-          </div>
+              <div class="portfolio-section__heading portfolio-section__heading--rule reveal">
+                <h2><span class="lang-en">Research Highlights</span><span class="lang-zh">研究成果</span></h2>
+              </div>
+              <ul class="research-overview reveal">
+                <li><span class="lang-en"><strong>Research Taste:</strong> Driven by first principles, grounded in theory. Proposing simple and effective methodologies.</span><span class="lang-zh"><strong>研究理念：</strong>由第一性原理驱动，以理论为根基，提出简单而有效的方法。</span></li>
+                <li><span class="lang-en"><strong>Academic achievements:</strong> 10+ first-author papers in leading international journals and conferences, including TPAMI, TNNLS, ICML, NeurIPS, CVPR, and AAAI.</span><span class="lang-zh"><strong>学术成就：</strong>在 TPAMI、TNNLS、ICML、NeurIPS、CVPR、AAAI 等国际顶级学术期刊与会议发表 10+ 篇一作论文。</span></li>
+              </ul>
+
+              <section id="llm-rl" class="research-topic" aria-labelledby="llm-rl-title">
+                <h3 id="llm-rl-title" class="research-topic__title reveal"><span class="lang-en">LLM Reinforcement Learning</span><span class="lang-zh">大模型强化学习</span></h3>
+
+                <article class="research-work" aria-labelledby="ripo-title">
+                  <header class="research-work__header reveal">
+                    <div class="project-title-row">
+                      <h4 id="ripo-title" class="research-work__title">RIPO</h4>
+                      <ul class="project-links">
+                        <li><a href="https://x.com/AiolusZero/status/2080173549793522173" target="_blank" rel="noreferrer">Twitter ↗</a></li>
+                        <li><a href="https://mp.weixin.qq.com/s/iPiVXZCksfcDmEkJ0ad8-g" target="_blank" rel="noreferrer"><span class="lang-en">Article ↗</span><span class="lang-zh">推文链接 ↗</span></a></li>
+                        <li><a href="https://openreview.net/forum?id=nSRbKvrmsH&amp;noteId=1Wi3gIODH5" target="_blank" rel="noreferrer"><span class="lang-en">Paper ↗</span><span class="lang-zh">论文链接 ↗</span></a></li>
+                        <li><a href="https://www.gensi-thuair.com/portal/blogdetail/RIPO" target="_blank" rel="noreferrer"><span class="lang-en">Blog ↗</span><span class="lang-zh">博客 ↗</span></a></li>
+                      </ul>
+                    </div>
+                    <p class="research-work__subtitle"><span class="lang-en">Beyond Euclidean Clipping: Overcoming Exploration Collapse in LLM RL via Riemannian Isometric Policy Optimization</span><span class="lang-zh">超越欧几里得裁剪：通过黎曼等距策略优化克服大模型强化学习的探索性崩溃</span></p>
+                  </header>
+                  <ul class="research-contributions reveal">
+                    <li><span class="lang-en"><strong>Theoretical breakthrough:</strong> Addresses a decade-old foundational flaw in PPO. It reveals, from first principles, that the geometric mismatch between PPO's implicit Euclidean metric and the underlying Riemannian manifold is the root cause of exploration collapse in LLM RL.</span><span class="lang-zh"><strong>理论突破：</strong>攻克强化学习基石算法 PPO 长达十年的底层逻辑缺陷。首次从理论本质上揭示，PPO 隐式采用的欧几里得度量与实际黎曼流形之间存在几何失配，是导致大模型强化学习“探索性崩溃”的根本原因。</span></li>
+                    <li><span class="lang-en"><strong>Algorithmic innovation:</strong> Introduces theoretically grounded Riemannian isometric updates to balance exploration and exploitation at the mathematical level, resolving longstanding training-stability challenges.</span><span class="lang-zh"><strong>算法创新：</strong>提出理论支持的黎曼等距更新，在数学底层实现探索与利用的平衡，并解决长期困扰的训练稳定性难题。</span></li>
+                    <li><span class="lang-en"><strong>State-of-the-art performance:</strong> Substantially outperforms existing algorithms across seven mathematics competitions, improving over GRPO by <strong>35%</strong> and providing a key approach to long-horizon logical reasoning.</span><span class="lang-zh"><strong>SOTA 性能：</strong>在 7 项数学竞赛中大幅超越现有算法，相比 GRPO 提升 <strong>35%</strong>，为长程逻辑推理难题提供关键技术路径。</span></li>
+                  </ul>
+                  <figure class="project-figure reveal">
+                    <a href="assets/RIPO.PNG" target="_blank" rel="noreferrer"><img src="assets/RIPO.PNG" alt="RIPO: Euclidean and Riemannian clipping geometry, policy objective, and results across mathematics competitions" width="1280" height="698" loading="lazy" decoding="async" /></a>
+                  </figure>
+                </article>
+
+                <article class="research-work" aria-labelledby="gppo-title">
+                  <header class="research-work__header reveal">
+                    <h4 id="gppo-title" class="research-work__title">GPPO</h4>
+                    <p class="research-work__subtitle"><span class="lang-en">Generalized Proximal Policy Optimization: Unify LLM RL Algorithms from the Perspective of Divergence</span><span class="lang-zh">广义近邻策略优化：从散度视角统一大模型强化学习算法</span></p>
+                  </header>
+                  <ul class="research-contributions reveal">
+                    <li><span class="lang-en"><strong>Theoretical breakthrough:</strong> Proves a generalized f-divergence trust-region theory, establishing monotonic policy-improvement guarantees under arbitrary f-divergence constraints.</span><span class="lang-zh"><strong>理论突破：</strong>证明广义 f-divergence trust region 理论，为任意 f-divergence 约束下的策略性能单调递增建立理论保障。</span></li>
+                    <li><span class="lang-en"><strong>Paradigm innovation:</strong> Introduces Generalized Proximal Policy Optimization, unifying GRPO, DAPO, DPPO, RIPO, and other LLM RL algorithms through a <strong>{divergence × estimator}</strong> design space. It further proves that different f-divergences induce distinct geometries and policy-update dynamics.</span><span class="lang-zh"><strong>范式创新：</strong>提出广义近邻策略优化，从散度视角统一 GRPO、DAPO、DPPO、RIPO 等主流 LLM RL 算法，构建 <strong>{divergence × estimator}</strong> 的算法设计范式。进一步证明，不同 f-divergence 诱导出不同几何结构与策略更新 dynamics。</span></li>
+                    <li><span class="lang-en"><strong>State-of-the-art performance:</strong> The best GPPO instances improve over GRPO by <strong>50%</strong> on mathematical reasoning and <strong>14%</strong> on code generation, achieving state-of-the-art results.</span><span class="lang-zh"><strong>SOTA 性能：</strong>在数学推理和代码生成任务中，最优 GPPO 实例相比 GRPO 分别提升 <strong>50%</strong> 和 <strong>14%</strong>，取得 SOTA 性能。</span></li>
+                  </ul>
+                  <figure class="project-figure reveal">
+                    <a href="assets/GPPO.png" target="_blank" rel="noreferrer"><img src="assets/GPPO.png" alt="GPPO framework: divergence and estimator design space, proximal regions, and policy-update geometry" width="2848" height="1118" loading="lazy" decoding="async" /></a>
+                  </figure>
+                </article>
+
+                <article class="research-work" aria-labelledby="tapo-title">
+                  <header class="research-work__header reveal">
+                    <h4 id="tapo-title" class="research-work__title">TAPO</h4>
+                    <p class="research-work__subtitle"><span class="lang-en">Trajectory-Aware Policy Optimization: Closing the State Distribution Gap in Long-Horizon LLM RL</span><span class="lang-zh">轨迹感知策略优化：弥合长程大模型强化学习中的状态分布差距</span></p>
+                  </header>
+                  <ul class="research-contributions reveal">
+                    <li><span class="lang-en"><strong>Theoretical breakthrough:</strong> Reveals how policy shift accumulates along trajectories in long-horizon LLM RL, causing a state-distribution mismatch. It derives the corresponding correction term in the off-policy gradient, exposing the limitations of GRPO and GSPO, which account only for token- or sequence-level policy shift.</span><span class="lang-zh"><strong>理论突破：</strong>首次揭示长程 LLM RL 中策略偏移沿轨迹累积并造成状态分布失配的关键问题，推导 Off-Policy Gradient 中对应的理论分布校正项，揭示现有 GRPO、GSPO 等方法仅考虑 token/sequence-level policy shift 的局限性。</span></li>
+                    <li><span class="lang-en"><strong>Algorithmic innovation:</strong> Introduces trajectory-aware policy-distribution correction, combining geometric-mean estimation for variance reduction with length-aware dynamic clipping. TAPO suppresses accumulated policy shift, substantially improves training stability, and enables sustained policy improvement.</span><span class="lang-zh"><strong>算法创新：</strong>提出 TAPO，引入基于轨迹的策略分布校正机制，结合几何均值估计降低方差与长度感知动态裁剪，有效抑制长程训练中的策略偏移累积，显著提升训练稳定性，持续提升策略性能。</span></li>
+                    <li><span class="lang-en"><strong>State-of-the-art performance:</strong> Substantially outperforms existing algorithms across eight mathematics and coding competitions, improving over GRPO by <strong>48%</strong> and <strong>12%</strong>, respectively, while enabling stable long-horizon RL training.</span><span class="lang-zh"><strong>SOTA 性能：</strong>在 8 项数学和代码竞赛中大幅超越现有算法，相比 GRPO 分别提升 <strong>48%</strong> 和 <strong>12%</strong>，实现长程 RL 稳定训练。</span></li>
+                  </ul>
+                  <figure class="project-figure reveal">
+                    <a href="assets/TAPO.png" target="_blank" rel="noreferrer"><img src="assets/TAPO.png" alt="TAPO trajectory-aware ratios and training stability compared with GRPO and GSPO" width="2498" height="862" loading="lazy" decoding="async" /></a>
+                  </figure>
+                </article>
+              </section>
+
+              <section id="implicit-neural-representation" class="research-topic" aria-labelledby="inr-title">
+                <h3 id="inr-title" class="research-topic__title reveal"><span class="lang-en">Implicit Neural Representation</span><span class="lang-zh">隐式神经表示</span></h3>
+                <p class="research-pending reveal"><span class="lang-en">Details to follow.</span><span class="lang-zh">后续更新。</span></p>
+              </section>
+              <section id="neural-architecture-design" class="research-topic" aria-labelledby="architecture-title">
+                <h3 id="architecture-title" class="research-topic__title reveal"><span class="lang-en">Neural Architecture Design</span><span class="lang-zh">神经架构设计</span></h3>
+                <p class="research-pending reveal"><span class="lang-en">Details to follow.</span><span class="lang-zh">后续更新。</span></p>
+              </section>
             </section>
 
             <footer class="portfolio-footer">
