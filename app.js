@@ -1,3 +1,5 @@
+import { isMainLocation, mainUrl } from "./routing.mjs";
+
 (() => {
   "use strict";
 
@@ -9,11 +11,15 @@
   const menuToggle = document.querySelector(".menu-toggle");
   const primaryNav = document.querySelector(".primary-nav");
   const languageToggle = document.querySelector("#language-toggle");
+  const siteLogo = document.querySelector(".site-logo");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const baseUrl = new URL("./", import.meta.url);
 
   let transitionStarted = false;
   let transitionStart = 0;
   let touchStartY = 0;
+  let transitionTimers = [];
+  let resumeIntroAnimation = () => {};
 
   const currentYear = document.querySelector("#current-year");
   if (currentYear) currentYear.textContent = new Date().getFullYear();
@@ -46,27 +52,108 @@
     });
   }
 
-  function enterSite() {
-    if (transitionStarted) return;
+  function clearTransitionTimers() {
+    transitionTimers.forEach((timer) => window.clearTimeout(timer));
+    transitionTimers = [];
+  }
+
+  function scrollToMainTarget() {
+    let id = window.location.hash.slice(1);
+    try {
+      id = decodeURIComponent(id);
+    } catch {
+      // Malformed external fragments should not prevent the page from opening.
+    }
+    const target = id ? document.getElementById(id) : null;
+    if (target && site.contains(target)) {
+      target.scrollIntoView({ behavior: "instant", block: "start" });
+    } else {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }
+
+  function showMain(animate = false) {
+    clearTransitionTimers();
     transitionStarted = true;
     transitionStart = performance.now();
+    document.documentElement.classList.toggle("direct-main", !animate);
     intro.classList.add("is-entering");
 
-    const revealDelay = reduceMotion ? 0 : 720;
-    const completeDelay = reduceMotion ? 50 : 2050;
-
-    window.setTimeout(() => {
+    const reveal = () => {
       site.classList.add("is-visible");
       site.setAttribute("aria-hidden", "false");
-    }, revealDelay);
-
-    window.setTimeout(() => {
+    };
+    const complete = () => {
       intro.classList.add("is-complete");
       intro.setAttribute("aria-hidden", "true");
       document.body.classList.remove("intro-active");
-      window.scrollTo({ top: 0, behavior: "instant" });
-    }, completeDelay);
+      scrollToMainTarget();
+    };
+
+    if (animate) {
+      transitionTimers = [
+        window.setTimeout(reveal, reduceMotion ? 0 : 720),
+        window.setTimeout(complete, reduceMotion ? 50 : 2050),
+      ];
+    } else {
+      reveal();
+      complete();
+    }
   }
+
+  function showIntro() {
+    clearTransitionTimers();
+    transitionStarted = false;
+    document.documentElement.classList.remove("direct-main");
+    intro.classList.remove("is-entering", "is-complete");
+    intro.setAttribute("aria-hidden", "false");
+    site.classList.remove("is-visible");
+    site.setAttribute("aria-hidden", "true");
+    document.body.classList.add("intro-active");
+    menuToggle.setAttribute("aria-expanded", "false");
+    primaryNav.classList.remove("is-open");
+    window.scrollTo({ top: 0, behavior: "instant" });
+    resumeIntroAnimation();
+  }
+
+  function syncLocation() {
+    if (isMainLocation(window.location.href, baseUrl)) {
+      const target = mainUrl(window.location.href, baseUrl);
+      if (target.href !== window.location.href) {
+        window.history.replaceState(window.history.state, "", target);
+      }
+      showMain();
+    } else {
+      showIntro();
+    }
+  }
+
+  function enterSite() {
+    if (transitionStarted) return;
+    window.history.pushState(null, "", mainUrl(window.location.href, baseUrl));
+    showMain(true);
+  }
+
+  const logoTarget = mainUrl(window.location.href, baseUrl);
+  logoTarget.hash = "";
+  siteLogo.href = logoTarget.href;
+  siteLogo.addEventListener("click", (event) => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const target = mainUrl(window.location.href, baseUrl);
+    target.hash = "";
+    if (target.href !== window.location.href) window.history.pushState(null, "", target);
+    menuToggle.setAttribute("aria-expanded", "false");
+    primaryNav.classList.remove("is-open");
+    showMain();
+  });
+
+  window.addEventListener("popstate", syncLocation);
+  window.addEventListener("hashchange", () => {
+    if (document.body.classList.contains("intro-active") && isMainLocation(window.location.href, baseUrl)) {
+      syncLocation();
+    }
+  });
 
   enterButton.addEventListener("click", enterSite);
 
@@ -146,6 +233,7 @@
     let height = 0;
     let dpr = 1;
     let stars = [];
+    let animationFrame = 0;
 
     function random(seed) {
       const x = Math.sin(seed * 999.91) * 43758.5453;
@@ -287,6 +375,7 @@
     }
 
     function render(time) {
+      animationFrame = 0;
       const elapsed = transitionStarted ? time - transitionStart : 0;
       const progress = transitionStarted ? Math.min(1, elapsed / 1750) : 0;
 
@@ -303,12 +392,19 @@
       drawAtmosphere(time, progress);
       drawBrandTransition(time, progress);
 
-      if (!intro.classList.contains("is-complete")) requestAnimationFrame(render);
+      if (!intro.classList.contains("is-complete")) animationFrame = requestAnimationFrame(render);
+    }
+
+    function resume() {
+      if (!animationFrame && !intro.classList.contains("is-complete")) {
+        animationFrame = requestAnimationFrame(render);
+      }
     }
 
     resize();
     window.addEventListener("resize", resize, { passive: true });
-    requestAnimationFrame(render);
+    resume();
+    return resume;
   }
 
   function setupFlowCanvas() {
@@ -404,6 +500,7 @@
     requestAnimationFrame(render);
   }
 
-  setupIntroCanvas();
+  syncLocation();
+  resumeIntroAnimation = setupIntroCanvas();
   setupFlowCanvas();
 })();

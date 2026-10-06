@@ -596,6 +596,15 @@ button {
   transform: translateY(0);
 }
 
+.direct-main .intro {
+  display: none;
+}
+
+.direct-main .site,
+.direct-main .site-header {
+  transition: none;
+}
+
 .site-logo {
   display: flex;
   align-items: center;

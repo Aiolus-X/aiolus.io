@@ -11,8 +11,13 @@
     <title>Aiolus - Welcome to the Era of Aiolution!</title>
     <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon-aiolus.svg?v=2" />
     <link rel="preload" as="image" href="assets/visuals/aiolus-gold-silver-planet-v5.webp" type="image/webp" />
-    <link rel="stylesheet" href="styles.css?v=20261007-blue-section-intros" />
-    <script src="app.js" defer></script>
+    <script>
+      if (new URLSearchParams(window.location.search).get("_aiolus_entry") === "main") {
+        document.documentElement.classList.add("direct-main");
+      }
+    </script>
+    <link rel="stylesheet" href="styles.css?v=20261007-main-route" />
+    <script type="module" src="app.js?v=20261007-main-route"></script>
   </head>
   <body class="intro-active">
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -81,7 +86,7 @@
 
     <div id="site" class="site" aria-hidden="true">
       <header class="site-header">
-        <a class="site-logo" href="#about" aria-label="Aiolus home">
+        <a class="site-logo" href="main" aria-label="Aiolus home">
           <svg class="site-logo__emblem" viewBox="0 0 954 442" aria-hidden="true">
             <defs>
               <mask id="nav-emblem-mask" maskUnits="userSpaceOnUse" style="mask-type: luminance">

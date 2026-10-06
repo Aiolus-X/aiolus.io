@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aiolus - Welcome to the Era of Aiolution!</title>
+    <script type="module">
+      import { mainEntryUrl } from "../routing.mjs";
+
+      const baseUrl = new URL("../", window.location.href);
+      window.location.replace(mainEntryUrl(window.location.href, baseUrl));
+    </script>
+  </head>
+  <body>
+    <p>Opening Aiolus… <a href="../?_aiolus_entry=main">Continue to the main page</a></p>
+    <noscript>Please enable JavaScript to view this interactive website.</noscript>
+  </body>
+</html>
