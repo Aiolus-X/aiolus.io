@@ -125,9 +125,10 @@ FalconNet图片
 - [x] RIPO 追加 `(ICML 2026)`；按用户明确年份修正原清单中的 `20246` 笔误。按后续要求，发表信息统一放在副标题末尾。
 - [x] 完成 BN-INR、Norm-INR、Split-Layer、RefConv、FalconNet 的中英文介绍；BN-INR 标注 CVPR 2024，Norm-INR 标注 TPAMI / SCI Q1 Top，Split-Layer 标注 AAAI 2026，RefConv 标注 TNNLS / SCI Q1 Top。
 - [x] FalconNet 按所提供摘要提炼三项 highlight：统一轻量架构设计、增强表征能力、更高准确率与更低参数/FLOPs；未添加摘要中没有的实验数值或会议年份。
-- [x] 按用户后续要求，BN-INR / Norm-INR 恢复原文中的院士身份、重要奖项和 Fellow 头衔，中英文同步；突出 Stanley Osher、Daniel Rueckert、George Em Karniadakis 的学术地位与各自评价，姓名及重要荣誉加粗，BN-INR 两位学者分段展示。
+- [x] 按用户后续要求，BN-INR / Norm-INR 恢复原文中的院士身份、重要奖项和 Fellow 头衔，中英文同步；突出 Stanley Osher、Daniel Rueckert、George Em Karniadakis 的学术地位与各自评价，姓名及重要荣誉加粗。BN-INR 第三点将两位学者的介绍合为一个连续段落，不再手动分段。
 - [x] BN 两图并排；Split-Layer 两图并排并按宽高比平衡列宽；FalconNet 第一图通栏，下方第二、第三图并排。
 - [x] BN-INR 两图整体、Norm-INR 单图及 FalconNet 最上方单图的宽度与 KernelAgent 第二张训练曲线统一为内容区的 80%；FalconNet 下方两图保持原大小与并排布局，其他配图大小不变，所有图片均保持居中与原始比例。
+- [x] GPPO 和 TAPO 配图同步缩小至内容区的 80%，与 KernelAgent 第二张训练曲线同宽；保持居中和原始比例，点击仍可查看原图，中英文同步生效。
 - [x] 所有九张新增科研图均保留原始 PNG，可点击查看；网页加载像素一致的无损 WebP，未改动样本、数据或公式。
 - [x] 两个项目与八项论文标题统一增加浅蓝色高亮条、深蓝侧线；名称和已有链接位于条内，副标题、发表信息与正文位于条外。
 - [x] 五项会议／期刊信息移至对应中英文副标题末尾；与副标题保持相同字体、字号、字重和颜色，不再单独缩小或变色。

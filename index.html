@@ -313,7 +313,7 @@
                     <li><span class="lang-en"><strong>Paradigm innovation:</strong> Introduces Generalized Proximal Policy Optimization, unifying GRPO, DAPO, DPPO, RIPO, and other LLM RL algorithms through a <strong>{divergence × estimator}</strong> design space. It further proves that different f-divergences induce distinct geometries and policy-update dynamics.</span><span class="lang-zh"><strong>范式创新：</strong>提出广义近段策略优化，从散度视角统一 GRPO、DAPO、DPPO、RIPO 等主流 LLM RL 算法，构建 <strong>{divergence × estimator}</strong> 的算法设计范式。进一步证明，不同 f-divergence 诱导出不同几何结构与策略更新 dynamics。</span></li>
                     <li><span class="lang-en"><strong>State-of-the-art performance:</strong> The best GPPO instances improve over GRPO by <strong>50%</strong> on mathematical reasoning and <strong>14%</strong> on code generation, achieving state-of-the-art results.</span><span class="lang-zh"><strong>SOTA 性能：</strong>在数学推理和代码生成任务中，最优 GPPO 实例相比 GRPO 分别提升 <strong>50%</strong> 和 <strong>14%</strong>，取得 SOTA 性能。</span></li>
                   </ul>
-                  <figure class="project-figure reveal">
+                  <figure class="project-figure research-figure--compact reveal">
                     <a href="assets/GPPO.png" target="_blank" rel="noreferrer"><img src="assets/GPPO.png" alt="GPPO framework: divergence and estimator design space, proximal regions, and policy-update geometry" width="2848" height="1118" loading="lazy" decoding="async" /></a>
                   </figure>
                 </article>
@@ -330,7 +330,7 @@
                     <li><span class="lang-en"><strong>Algorithmic innovation:</strong> Introduces trajectory-aware policy-distribution correction, combining geometric-mean estimation for variance reduction with length-aware dynamic clipping. TAPO suppresses accumulated policy shift, substantially improves training stability, and enables sustained policy improvement.</span><span class="lang-zh"><strong>算法创新：</strong>提出 TAPO，引入基于轨迹的策略分布校正机制，结合几何均值估计降低方差与长度感知动态裁剪，有效抑制长程训练中的策略偏移累积，显著提升训练稳定性，持续提升策略性能。</span></li>
                     <li><span class="lang-en"><strong>State-of-the-art performance:</strong> Substantially outperforms existing algorithms across eight mathematics and coding competitions, improving over GRPO by <strong>48%</strong> and <strong>12%</strong>, respectively, while enabling stable long-horizon RL training.</span><span class="lang-zh"><strong>SOTA 性能：</strong>在 8 项数学和代码竞赛中大幅超越现有算法，相比 GRPO 分别提升 <strong>48%</strong> 和 <strong>12%</strong>，实现长程 RL 稳定训练。</span></li>
                   </ul>
-                  <figure class="project-figure reveal">
+                  <figure class="project-figure research-figure--compact reveal">
                     <a href="assets/TAPO.png" target="_blank" rel="noreferrer"><img src="assets/TAPO.png" alt="TAPO trajectory-aware ratios and training stability compared with GRPO and GSPO" width="2498" height="862" loading="lazy" decoding="async" /></a>
                   </figure>
                 </article>
@@ -351,12 +351,10 @@
                     <li><span class="lang-en"><strong>Leading performance:</strong> Achieves leading results across six multimodal signal-representation and inverse-problem tasks, including image representation, CT/MRI reconstruction, and novel-view synthesis.</span><span class="lang-zh"><strong>领先性能：</strong>在图像表示、CT/MRI 重建、新视角合成等六大多模态信号表示和逆问题求解任务上达到领先水平。</span></li>
                     <li class="research-impact">
                       <div class="lang-en">
-                        <p><strong>International recognition:</strong> <strong>Prof. Stanley Osher (UCLA)</strong> — a member of the <strong>U.S. National Academy of Sciences, National Academy of Engineering, and American Academy of Arts and Sciences</strong>, a <strong>Gauss Prize laureate</strong> (the highest honor in applied mathematics), and an AMS/SIAM Fellow — highly praised this work in his paper for effectively improving INR training stability and speed.</p>
-                        <p><strong>Prof. Daniel Rueckert (Imperial College London)</strong> — a <strong>Leibniz Prize laureate</strong> (Germany's highest research honor), a member of the <strong>German National Academy of Sciences and the UK Royal Academy of Engineering</strong>, and a MICCAI/IEEE/AMS/AIMBE Fellow — highly praised this work in his paper for providing deep, comprehensive insights into the success of INRs, recognizing it as a representative advance in architecture innovation.</p>
+                        <p><strong>International recognition:</strong> <strong>Prof. Stanley Osher (UCLA)</strong> — a member of the <strong>U.S. National Academy of Sciences, National Academy of Engineering, and American Academy of Arts and Sciences</strong>, a <strong>Gauss Prize laureate</strong> (the highest honor in applied mathematics), and an AMS/SIAM Fellow — highly praised this work in his paper for effectively improving INR training stability and speed. <strong>Prof. Daniel Rueckert (Imperial College London)</strong> — a <strong>Leibniz Prize laureate</strong> (Germany's highest research honor), a member of the <strong>German National Academy of Sciences and the UK Royal Academy of Engineering</strong>, and a MICCAI/IEEE/AMS/AIMBE Fellow — highly praised this work in his paper for providing deep, comprehensive insights into the success of INRs, recognizing it as a representative advance in architecture innovation.</p>
                       </div>
                       <div class="lang-zh">
-                        <p><strong>高国际影响力：</strong><strong>美国三院院士（科学、工程、艺术与科学）</strong>、应用数学最高奖 <strong>Gauss Prize 得主</strong>、AMS/SIAM Fellow，<strong>UCLA Stanley Osher 教授</strong>在其论文中高度肯定该工作能有效提升 INR 训练稳定性和速度。</p>
-                        <p><strong>Leibniz Prize 得主（德国科研最高奖）</strong>、<strong>德国科学院／英国皇家工程院院士</strong>、MICCAI/IEEE/AMS/AIMBE Fellow，<strong>帝国理工学院 Daniel Rueckert 教授</strong>在其论文中高度肯定该工作深刻洞察并全面阐释了 INR 的成功，是架构创新的代表性工作。</p>
+                        <p><strong>高国际影响力：</strong><strong>美国三院院士（科学、工程、艺术与科学）</strong>、应用数学最高奖 <strong>Gauss Prize 得主</strong>、AMS/SIAM Fellow，<strong>UCLA Stanley Osher 教授</strong>在其论文中高度肯定该工作能有效提升 INR 训练稳定性和速度；<strong>Leibniz Prize 得主（德国科研最高奖）</strong>、<strong>德国科学院／英国皇家工程院院士</strong>、MICCAI/IEEE/AMS/AIMBE Fellow，<strong>帝国理工学院 Daniel Rueckert 教授</strong>在其论文中高度肯定该工作深刻洞察并全面阐释了 INR 的成功，是架构创新的代表性工作。</p>
                       </div>
                     </li>
                   </ul>
