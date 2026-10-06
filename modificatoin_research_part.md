@@ -4,7 +4,7 @@
 
 - [x] 1.整体排版和Project Highlights保持一致
 - [x] 2.下面加两句总领句：
-* Research Taste：Driven by first principles, grounded in theory. Propose Simple and effective methodologies.
+* Research taste：Driven by first principles, grounded in theory. Propose Simple and effective methodologies.
 * 学术成就：在 TPAMI，TNNLS，ICML，NIPS，CVPR，AAAI 等国际顶级学术期刊/会议发表 10+一作论文
 - [x] 3.其他乱七八糟的都删掉，然后和KernelAgent，FLEX一样，分三个板块：LLM Reinforcement Learning，Implicit Neural Representation，Neural Architecture Design；对应的中文是：大模型强化学习，隐式神经表示，神经架构设计
 - [x] 4.LLM RL这个部分主要介绍这几个工作：
