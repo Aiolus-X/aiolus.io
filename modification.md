@@ -26,7 +26,8 @@ icon3 Achieving world-leading GPU kernel generation performance
 
 Continuous Agentic Evolving with FLEX
 icon1 FLEX (Forward Learning from Experience) introduces a new learning paradigm for AI
-（按后续确认删除此项下的补充 bullet。）
+（保留以下文字，使用与标题文字对齐的普通段落，不显示 bullet 圆点。）
+It enables agents to continuously self-evolve through experience, fundamentally overturning the traditional model-training framework based on gradient backpropagation and taking a step toward artificial general intelligence (AGI).
 
 icon2 Continuous self-evolution for performance enhancement during deployment
 * Olympiad-level mathematics: enhance the agent performance from 40% to 63% on AIME25
@@ -56,7 +57,7 @@ icon3 Knowledge transfer across agents to build collective intelligence
 - [x] 用户确认化学逆合成为 `20% → 30%`；中英文正文同步修正，与 Claude-Sonnet-4.5 的 LLM→FLEX 数据一致，原图数据无须更改。
 - [x] 用户确认 GenSI 地址 `https://www.gensi-thuair.com/portal_home` 无需调整，中英文保留该地址。本环境先前的 HTTP 404 仅作为访问记录，不代表此次重新验证成功。
 - [x] 交换 KernelAgent 第二、第三点的图标样式，正文与配图顺序保持不变。
-- [x] 删除 FLEX 第一点下方的补充 bullet，保留该点标题与流程图；中英文同步。
+- [x] FLEX 第一点下方只去掉 bullet 圆点，完整保留原说明文字，改为与标题文字对齐的普通段落；中英文同步。
 - [x] 项目正文、分点、说明文字与个人简介统一字号：桌面 22px、手机 20px；Scaling 长标题在较窄桌面按 20–22px 适配以保持单行。
 - [x] KernelAgent 和 FLEX 项目标题增大至最高 40px，仍小于 Project Highlights 一级栏目标题。
 - [x] 五张项目图从 80% 放大 20% 至 96%；KernelAgent 第二张训练曲线图仍为 80%。
