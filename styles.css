@@ -1864,10 +1864,6 @@ html[data-language="zh"] .lang-en {
   margin: 28px auto 0;
 }
 
-.project-figure--scaling {
-  width: 80%;
-}
-
 .project-figure a {
   display: block;
   cursor: zoom-in;
@@ -2003,6 +1999,17 @@ html[data-language="zh"] .lang-en {
 
 .research-gallery__overview {
   grid-column: 1 / -1;
+}
+
+.research-gallery--falconnet .research-gallery__overview {
+  /* Match 80% of the content column within a 96%-wide gallery. */
+  width: calc(100% * 80 / 96);
+  justify-self: center;
+}
+
+.project-figure--scaling,
+.research-figure--compact {
+  width: 80%;
 }
 
 .portfolio-footer {
