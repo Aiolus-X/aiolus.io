@@ -1750,6 +1750,25 @@ html[data-language="zh"] .lang-en {
   gap: 14px 24px;
 }
 
+.work-titlebar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+  min-width: 0;
+  padding: 18px 22px;
+  border-left: 3px solid #245c9c;
+  border-radius: 0 8px 8px 0;
+  background: #edf3fb;
+}
+
+.work-titlebar > h3,
+.work-titlebar > h4 {
+  min-width: 0;
+  margin: 0;
+}
+
 .project-links {
   display: flex;
   flex-wrap: wrap;
@@ -1927,6 +1946,16 @@ html[data-language="zh"] .lang-en {
   line-height: 1.2;
 }
 
+.research-venue {
+  display: inline-block;
+  color: #55677c;
+  font-family: inherit;
+  font-size: 0.67em;
+  font-weight: 500;
+  letter-spacing: 0;
+  vertical-align: baseline;
+}
+
 .research-work__subtitle {
   margin: 18px 0 0;
   color: var(--portfolio-ink);
@@ -1936,11 +1965,46 @@ html[data-language="zh"] .lang-en {
   text-wrap: pretty;
 }
 
-.research-pending {
-  margin: 24px 0 0;
-  color: var(--portfolio-muted);
-  font-size: 22px;
-  line-height: 1.65;
+.research-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  width: 96%;
+  margin: 28px auto 0;
+}
+
+.research-gallery figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.research-gallery a {
+  display: block;
+  cursor: zoom-in;
+}
+
+.research-gallery a:focus-visible {
+  outline: 2px solid var(--portfolio-blue);
+  outline-offset: 5px;
+}
+
+.research-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.research-gallery--split-layer {
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+}
+
+.research-gallery--falconnet {
+  grid-template-columns: minmax(0, 1.27fr) minmax(0, 1fr);
+}
+
+.research-gallery__overview {
+  grid-column: 1 / -1;
 }
 
 .portfolio-footer {
@@ -2360,8 +2424,9 @@ html[data-language="zh"] .portfolio-about .bilingual-stack > .lang-zh {
   .projects-intro,
   .research-overview,
   .research-contributions,
-  .research-work__subtitle,
-  .research-pending { font-size: 20px; }
+  .research-work__subtitle { font-size: 20px; }
+  .research-gallery { gap: 12px; margin-top: 22px; }
+  .work-titlebar { padding: 16px; gap: 14px; }
   .research-topic + .research-topic { margin-top: 56px; padding-top: 48px; }
   .research-work + .research-work { margin-top: 48px; padding-top: 40px; }
   .project-figure { margin-top: 22px; }

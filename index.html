@@ -11,7 +11,7 @@
     <title>Aiolus - Welcome to the Era of Aiolution!</title>
     <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon-aiolus.svg?v=2" />
     <link rel="preload" as="image" href="assets/visuals/aiolus-gold-silver-planet-v5.webp" type="image/webp" />
-    <link rel="stylesheet" href="styles.css?v=20261006-research-highlights" />
+    <link rel="stylesheet" href="styles.css?v=20261006-research-titlebars" />
     <script src="app.js" defer></script>
   </head>
   <body class="intro-active">
@@ -175,7 +175,7 @@
               </div>
               <p class="projects-intro reveal"><span class="lang-en">Solving real-world problems through meticulously crafted, elegant, and scalable engineering.</span><span class="lang-zh">用精益求精、简洁优雅、可规模化的工程方案，解决真实世界的问题。</span></p>
               <article class="project-feature" aria-labelledby="kernelagent-title">
-                <header class="project-feature__header reveal">
+                <header class="project-feature__header work-titlebar reveal">
                   <h3 id="kernelagent-title">KernelAgent</h3>
                 </header>
                 <section class="project-point reveal" aria-labelledby="kernelagent-system">
@@ -216,7 +216,7 @@
 
               <article class="project-feature" aria-labelledby="flex-title">
                 <header class="project-feature__header reveal">
-                  <div class="project-title-row">
+                  <div class="project-title-row work-titlebar">
                     <h3 id="flex-title">Continuous Agentic Evolving with FLEX</h3>
                     <ul class="project-links">
                       <li><a href="https://flex-gensi-thuair.github.io/" target="_blank" rel="noreferrer"><span class="lang-en">Homepage ↗</span><span class="lang-zh">项目主页 ↗</span></a></li>
@@ -280,8 +280,8 @@
 
                 <article class="research-work" aria-labelledby="ripo-title">
                   <header class="research-work__header reveal">
-                    <div class="project-title-row">
-                      <h4 id="ripo-title" class="research-work__title"><span class="lang-en">RIPO: Riemannian Isometric Policy Optimization</span><span class="lang-zh">RIPO：黎曼等距策略优化</span></h4>
+                    <div class="project-title-row work-titlebar">
+                      <h4 id="ripo-title" class="research-work__title"><span class="lang-en">RIPO: Riemannian Isometric Policy Optimization</span><span class="lang-zh">RIPO：黎曼等距策略优化</span> <span class="research-venue">(ICML 2026)</span></h4>
                       <ul class="project-links">
                         <li><a href="https://x.com/AiolusZero/status/2080173549793522173" target="_blank" rel="noreferrer">Twitter ↗</a></li>
                         <li><a href="https://mp.weixin.qq.com/s/iPiVXZCksfcDmEkJ0ad8-g" target="_blank" rel="noreferrer"><span class="lang-en">Article ↗</span><span class="lang-zh">推文链接 ↗</span></a></li>
@@ -303,7 +303,9 @@
 
                 <article class="research-work" aria-labelledby="gppo-title">
                   <header class="research-work__header reveal">
-                    <h4 id="gppo-title" class="research-work__title"><span class="lang-en">GPPO: Generalized Proximal Policy Optimization</span><span class="lang-zh">GPPO：广义近段策略优化</span></h4>
+                    <div class="work-titlebar">
+                      <h4 id="gppo-title" class="research-work__title"><span class="lang-en">GPPO: Generalized Proximal Policy Optimization</span><span class="lang-zh">GPPO：广义近段策略优化</span></h4>
+                    </div>
                     <p class="research-work__subtitle"><span class="lang-en">Unify LLM RL Algorithms from the Perspective of Divergence</span><span class="lang-zh">从散度视角统一大模型强化学习算法</span></p>
                   </header>
                   <ul class="research-contributions reveal">
@@ -318,7 +320,9 @@
 
                 <article class="research-work" aria-labelledby="tapo-title">
                   <header class="research-work__header reveal">
-                    <h4 id="tapo-title" class="research-work__title"><span class="lang-en">TAPO: Trajectory-Aware Policy Optimization</span><span class="lang-zh">TAPO：轨迹感知策略优化</span></h4>
+                    <div class="work-titlebar">
+                      <h4 id="tapo-title" class="research-work__title"><span class="lang-en">TAPO: Trajectory-Aware Policy Optimization</span><span class="lang-zh">TAPO：轨迹感知策略优化</span></h4>
+                    </div>
                     <p class="research-work__subtitle"><span class="lang-en">Closing the State Distribution Gap in Long-Horizon LLM RL</span><span class="lang-zh">弥合长程大模型强化学习中的状态分布差距</span></p>
                   </header>
                   <ul class="research-contributions reveal">
@@ -334,11 +338,93 @@
 
               <section id="implicit-neural-representation" class="research-topic" aria-labelledby="inr-title">
                 <h3 id="inr-title" class="research-topic__title reveal"><span class="lang-en">Implicit Neural Representation</span><span class="lang-zh">隐式神经表示</span></h3>
-                <p class="research-pending reveal"><span class="lang-en">Details to follow.</span><span class="lang-zh">后续更新。</span></p>
+
+                <article class="research-work" aria-labelledby="bn-inr-title">
+                  <header class="research-work__header reveal">
+                    <div class="work-titlebar">
+                      <h4 id="bn-inr-title" class="research-work__title">BN-INR <span class="research-venue">(CVPR 2024)</span></h4>
+                    </div>
+                    <p class="research-work__subtitle"><span class="lang-en">Batch Normalization Alleviates the Spectral Bias in Coordinate Networks</span><span class="lang-zh">批归一化缓解坐标网络的频谱偏好</span></p>
+                  </header>
+                  <ul class="research-contributions reveal">
+                    <li><span class="lang-en"><strong>Theoretical innovation:</strong> Introduces normalization to implicit neural representations. Mean-field analysis shows how it corrects the ill-conditioned neural tangent kernel (NTK) eigenspectrum and alleviates spectral bias.</span><span class="lang-zh"><strong>理论创新：</strong>首次在 INR 领域引入归一化，通过平均场理论证明其能够修正 NTK 特征值的病态谱，解决频谱偏好问题。</span></li>
+                    <li><span class="lang-en"><strong>Leading performance:</strong> Achieves leading results across six multimodal signal-representation and inverse-problem tasks, including image representation, CT/MRI reconstruction, and novel-view synthesis.</span><span class="lang-zh"><strong>领先性能：</strong>在图像表示、CT/MRI 重建、新视角合成等六大多模态信号表示和逆问题求解任务上达到领先水平。</span></li>
+                    <li><span class="lang-en"><strong>Academic impact:</strong> Recognized in papers by Stanley Osher (UCLA) and Daniel Rueckert (Imperial College London) for improving INR training stability and speed, and for insights into INR architectures.</span><span class="lang-zh"><strong>学术影响：</strong>Stanley Osher（UCLA）与 Daniel Rueckert（帝国理工学院）在相关论文中肯定了本工作对 INR 训练稳定性、效率及架构理解的贡献。</span></li>
+                  </ul>
+                  <div class="research-gallery research-gallery--pair reveal">
+                    <figure><a href="assets/BN-1.png" target="_blank" rel="noreferrer"><img src="assets/research-inr-nas/BN-1.webp" alt="BN-INR: NTK eigenvalue distributions and image reconstruction with and without batch normalization" width="1184" height="1216" loading="lazy" decoding="async" /></a></figure>
+                    <figure><a href="assets/BN-2.png" target="_blank" rel="noreferrer"><img src="assets/research-inr-nas/BN-2.webp" alt="BN-INR: 3D reconstruction comparison and original evaluation values" width="892" height="914" loading="lazy" decoding="async" /></a></figure>
+                  </div>
+                </article>
+
+                <article class="research-work" aria-labelledby="norm-inr-title">
+                  <header class="research-work__header reveal">
+                    <div class="work-titlebar">
+                      <h4 id="norm-inr-title" class="research-work__title">Norm-INR <span class="research-venue">(TPAMI · SCI Q1 Top)</span></h4>
+                    </div>
+                    <p class="research-work__subtitle"><span class="lang-en">Towards the Spectral Bias Alleviation by Normalizations in Coordinate Networks</span><span class="lang-zh">通过归一化缓解坐标网络的频谱偏好</span></p>
+                  </header>
+                  <ul class="research-contributions reveal">
+                    <li><span class="lang-en"><strong>Theoretical breakthrough:</strong> Reveals the mathematical basis of spectral bias in implicit neural representations and develops a systematic theory of spectral regulation through normalization across multiple dimensions.</span><span class="lang-zh"><strong>理论突破：</strong>深入揭示隐式神经表示频谱偏好的数学本质，并系统构建基于多维度归一化的频谱调控理论。</span></li>
+                    <li><span class="lang-en"><strong>State-of-the-art performance:</strong> Proposes CrossNorm, achieving state-of-the-art results in 3D surface reconstruction, 3D multi-view stereo reconstruction, and 5D novel-view synthesis.</span><span class="lang-zh"><strong>最优性能：</strong>提出 CrossNorm 算法，在 3D 表面重建、3D 多视角立体重建、5D 新视角合成等应用中取得最优性能。</span></li>
+                    <li><span class="lang-en"><strong>Academic impact:</strong> Recognized in a paper by George Em Karniadakis (Brown University) for its role in automatically regulating the NTK spectrum and spectral bias.</span><span class="lang-zh"><strong>学术影响：</strong>George Em Karniadakis（布朗大学）在其通信论文中肯定了本工作对 NTK 谱和频谱偏好自动化调控的作用。</span></li>
+                  </ul>
+                  <figure class="project-figure reveal"><a href="assets/Norm-INR.png" target="_blank" rel="noreferrer"><img src="assets/research-inr-nas/Norm-INR.webp" alt="Norm-INR: NTK spectra and original image reconstructions with BatchNorm, LayerNorm, GlobalNorm, and CrossNorm" width="1548" height="752" loading="lazy" decoding="async" /></a></figure>
+                </article>
+
+                <article class="research-work" aria-labelledby="split-layer-title">
+                  <header class="research-work__header reveal">
+                    <div class="work-titlebar">
+                      <h4 id="split-layer-title" class="research-work__title">Split-Layer <span class="research-venue">(AAAI 2026)</span></h4>
+                    </div>
+                    <p class="research-work__subtitle"><span class="lang-en">Enhancing Implicit Neural Representation by Maximizing the Dimensionality of Feature Space</span><span class="lang-zh">通过最大化特征空间维度增强隐式神经表示</span></p>
+                  </header>
+                  <ul class="research-contributions reveal">
+                    <li><span class="lang-en"><strong>Algorithmic innovation:</strong> Redefines the network layer through Split-Layer to address inefficient feature representation. A theoretical link between architecture and feature-space dimensionality expands linear feature dimensions into a combinatorially larger space, substantially increasing representation capacity.</span><span class="lang-zh"><strong>算法创新：</strong>针对神经网络低效表示特征的问题，提出 Split-Layer 重定义网络层结构。建立模型结构与特征空间维度的理论关系，将线性特征维度扩展至超高维组合数维度，大幅拓展可表示的特征范围，增强表示能力。</span></li>
+                    <li><span class="lang-en"><strong>State-of-the-art performance:</strong> Establishes new state-of-the-art results on signal-representation and inverse-problem tasks, including images, 3D structures, CT reconstruction, and novel-view synthesis.</span><span class="lang-zh"><strong>最优性能：</strong>在图像与三维结构表示、CT 重建、新视角合成等信号表示和逆问题求解任务上达到新的最优水平。</span></li>
+                  </ul>
+                  <div class="research-gallery research-gallery--pair research-gallery--split-layer reveal">
+                    <figure><a href="assets/SL-1.png" target="_blank" rel="noreferrer"><img src="assets/research-inr-nas/SL-1.webp" alt="Fully connected layer and Split-Layer with N splits" width="1666" height="604" loading="lazy" decoding="async" /></a></figure>
+                    <figure><a href="assets/SL-2.png" target="_blank" rel="noreferrer"><img src="assets/research-inr-nas/SL-2.webp" alt="Original feature basis visualizations for SIREN and Split-SIREN with two and three splits" width="1074" height="662" loading="lazy" decoding="async" /></a></figure>
+                  </div>
+                </article>
               </section>
               <section id="neural-architecture-design" class="research-topic" aria-labelledby="architecture-title">
                 <h3 id="architecture-title" class="research-topic__title reveal"><span class="lang-en">Neural Architecture Design</span><span class="lang-zh">神经架构设计</span></h3>
-                <p class="research-pending reveal"><span class="lang-en">Details to follow.</span><span class="lang-zh">后续更新。</span></p>
+
+                <article class="research-work" aria-labelledby="refconv-title">
+                  <header class="research-work__header reveal">
+                    <div class="work-titlebar">
+                      <h4 id="refconv-title" class="research-work__title">RefConv <span class="research-venue">(TNNLS · SCI Q1 Top)</span></h4>
+                    </div>
+                    <p class="research-work__subtitle"><span class="lang-en">Re-parameterized Refocusing Convolution for Powerful ConvNets</span><span class="lang-zh">重参数化重聚焦卷积构建强大的卷积神经网络</span></p>
+                  </header>
+                  <ul class="research-contributions reveal">
+                    <li><span class="lang-en"><strong>Algorithmic innovation:</strong> Introduces refocusing learning to overcome bottlenecks caused by weak interactions between network parameters. New connections between model parameters and representation priors enable richer learned representations.</span><span class="lang-zh"><strong>算法创新：</strong>针对神经网络参数之间缺乏关联导致的性能瓶颈，提出重聚焦学习算法，在模型参数和表征先验之间建立新的联系，从而学习新的表征，提升神经网络表示能力。</span></li>
+                    <li><span class="lang-en"><strong>Stronger models, no extra inference cost:</strong> Substantially improves existing models across recognition, detection, segmentation, and adversarial-attack tasks. Re-parameterization preserves inference efficiency.</span><span class="lang-zh"><strong>大幅提升性能：</strong>在识别、检测、分割、攻击等视觉任务上提升现有模型性能，通过重参数化实现无需额外推理开销。</span></li>
+                    <li><span class="lang-en"><strong>Practical impact:</strong> Applied across intelligent transportation and road detection, medical image analysis, industrial remote sensing, and ecological monitoring.</span><span class="lang-zh"><strong>实际影响：</strong>算法广泛应用于智能交通与道路检测、医疗影像诊断、工业遥感与生态监测等实际场景。</span></li>
+                  </ul>
+                  <figure class="project-figure reveal"><a href="assets/RefConv.png" target="_blank" rel="noreferrer"><img src="assets/research-inr-nas/RefConv.webp" alt="RefConv refocusing transformation and re-parameterization from pre-training to inference" width="2740" height="1070" loading="lazy" decoding="async" /></a></figure>
+                </article>
+
+                <article class="research-work" aria-labelledby="falconnet-title">
+                  <header class="research-work__header reveal">
+                    <div class="work-titlebar">
+                      <h4 id="falconnet-title" class="research-work__title">FalconNet</h4>
+                    </div>
+                    <p class="research-work__subtitle"><span class="lang-en">Factorization for the Light-weight ConvNets</span><span class="lang-zh">通过因子化设计打造轻量卷积神经网络</span></p>
+                  </header>
+                  <ul class="research-contributions reveal">
+                    <li><span class="lang-en"><strong>Unified architecture design:</strong> Factorizes lightweight CNNs from the overall architecture down to their operators. LightNet and a Meta Light Block provide a consistent foundation for comparing and improving model designs.</span><span class="lang-zh"><strong>统一架构设计：</strong>从整体架构到基本算子，由粗到细分解轻量 CNN。以 LightNet 和 Meta Light Block 建立统一设计基础，消除架构冗余，让性能提升的来源更清晰。</span></li>
+                    <li><span class="lang-en"><strong>Greater representational capacity:</strong> RepSO introduces multiple spatial-operator branches, while receptive-range-guided RefCO sparsely factorizes channel operators, bringing together stronger features and efficient computation.</span><span class="lang-zh"><strong>增强表征能力：</strong>RepSO 通过多分支空间算子增强特征表达，RefCO 在感受范围指导下稀疏分解通道算子，兼顾表征能力与计算效率。</span></li>
+                    <li><span class="lang-en"><strong>Better accuracy with less compute:</strong> Combines these components into FalconNet, achieving higher accuracy with fewer parameters and FLOPs than existing lightweight CNNs.</span><span class="lang-zh"><strong>更高精度，更低开销：</strong>将上述组件整合为 FalconNet，相比现有轻量 CNN，以更少的参数量和 FLOPs 获得更高准确率。</span></li>
+                  </ul>
+                  <div class="research-gallery research-gallery--falconnet reveal">
+                    <figure class="research-gallery__overview"><a href="assets/FalconNet-1.png" target="_blank" rel="noreferrer"><img src="assets/research-inr-nas/FalconNet-1.webp" alt="FalconNet overall architecture, stem, subsampling layers, and head" width="2344" height="924" loading="lazy" decoding="async" /></a></figure>
+                    <figure><a href="assets/FalconNet-2.png" target="_blank" rel="noreferrer"><img src="assets/research-inr-nas/FalconNet-2.webp" alt="FalconNet factorized channel operator and feature-map dimensions" width="1696" height="678" loading="lazy" decoding="async" /></a></figure>
+                    <figure><a href="assets/FalconNet-3.png" target="_blank" rel="noreferrer"><img src="assets/research-inr-nas/FalconNet-3.webp" alt="FalconNet spatial operator: multi-branch training and re-parameterized inference" width="1326" height="676" loading="lazy" decoding="async" /></a></figure>
+                  </div>
+                </article>
               </section>
             </section>
 

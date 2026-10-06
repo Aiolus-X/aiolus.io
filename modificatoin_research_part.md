@@ -1,6 +1,6 @@
 # Research 修改清单
 
-`[x]` 表示已完成；`[ ]` 表示具体内容待补充。
+`[x]` 表示已完成；`[ ]` 表示尚待完成或补充。
 
 - [x] 1.整体排版和Project Highlights保持一致
 - [x] 2.下面加两句总领句：
@@ -8,7 +8,7 @@
 * 学术成果：在 TPAMI，TNNLS，ICML，NIPS，CVPR，AAAI 等国际顶级学术期刊/会议发表 10+一作论文
 - [x] 3.其他乱七八糟的都删掉，然后和KernelAgent，FLEX一样，分三个板块：LLM Reinforcement Learning，Implicit Neural Representation，Neural Architecture Design；对应的中文是：大模型强化学习，隐式神经表示，神经架构设计
 - [x] 4.LLM RL这个部分主要介绍这几个工作：
-RIPO
+RIPO (ICML 2026)
 副标题：Beyond Euclidean Clipping: Overcoming Exploration Collapse in LLM RL via
 Riemannian Isometric Policy Optimization
  理论突破：攻克强化学习基石算法 PPO 长达十年的底层逻辑缺陷。首次从理论本质上揭示 PPO 隐式采用欧几里得
@@ -37,10 +37,68 @@ Trajectory-Aware Policy Optimization: Closing the State Distribution Gap in Long
  SOTA 性能：在 8 项数学和代码竞赛中大幅超越现有算法，相比 GRPO 提升 48%和 12%，实现长程 RL 稳定训练。
 TAPO图
 
-- [ ] 5.Implicit Neural Representation这个部分主要介绍这几个工作：
-（之后更新）
-- [ ] 6.Neural Architecture Design这个部分主要介绍这几个工作：
-（之后更新）
+- [x] 5.Implicit Neural Representation这个部分主要介绍这几个工作：
+BN-INR (CVPR 2024)
+Batch Normalization Alleviates the Spectral Bias in Coordinate Networks
+理论创新：首次在 INR 领域引入归一化，通过平均场理论证明能修正 NTK 特征值病态谱，解决频率偏好问题。
+ 领先性能：在图像表示、CT/MRI 重建、新视角合成等六大多模态信号表示和逆问题求解任务上达到领先水平。
+ 高国际影响力：美国三院院士（科学、工程、艺术与科学）、应用数学最高奖 Gauss Prize 得主（菲尔兹奖同级）、
+AMS/IAM Fellow、 UCLA Stanley Osher 教授在其论文中高度肯定该工作能有效提升 INR 训练稳定性和速度； Leibniz
+Price 得主（德国科研最高奖）、德国科学院/英国工程学院院士、MICCAI/IEEE/AMS/AIMBE Fellow，帝国理工学
+院 Daniel Rueckert 教授在其论文中高度肯定该工作深刻洞察并全面阐释了 INR 的成功， 是架构创新的代表性工作。
+BN图片
+
+
+Norm-INR (TPAMI, SCI Q1 Top)
+Towards the Spectral bias Alleviation by Normalizations in Coordinate Networks
+理论突破：深入揭示隐式神经表示频谱偏好的数学本质，并系统性地构建一套基于多维度归一化的频谱调控理论。
+ 最优性能：提出 CrossNorm 算法，在 3D 表面重建、3D 多视角立体重建、5D 新视角合成等应用取得最优性能。
+ 高国际影响力： 美国两院院士 （工程、 艺术与科学） 、 G.I. Taylor Medal 得主、 AAAS/SIAM/APS/ASME/AIAA Fellow、布朗大学 George Em Karniadakis 教授在其通信论文中高度肯定该工作对 NTK 谱和频谱偏好自动化调控的作用。
+Norm-INR图片
+
+Split-Layer (AAAI 2026)
+Enhancing Implicit Neural Representation by Maximizing the Dimensionality of Feature Space
+ 算法创新：针对神经网络低效表示特征的问题，提出 Split-Layer 重定义网络层结构。建立模型结构与特征空间维度
+的理论关系，有效扩展线性特征维度至超高维组合数维度，大幅提升网络可表示的特征范围，显著增强表示能力。
+ 最优性能：在图像/三维结构表示、CT 重建、新视角合成等信号表示和逆问题求解任务上达到新的最优水平。
+SL图片
+
+- [x] 6.Neural Architecture Design这个部分主要介绍这几个工作：
+RefConv (TNNLS, SCI Q1 Top)
+Re-parameterized Refocusing Convolution for Powerful ConvNets (中文是：重参数化重聚焦卷积构建强大的卷积神经网络)
+ 算法创新：针对神经网络参数之间缺乏关联导致性能瓶颈的问题，提出创新性的重聚焦学习算法，在模型参数和表
+征先验之间建立新的联系，从而学习到新的表征，有效提升神经网络表示能力。
+ 大幅提升性能： 在识别、 检测、 分割、 攻击等视觉任务上大幅提升现有模型性能， 采用重参数化无需额外推理开销。
+ 高影响力：所提出算法广泛应用于智能交通与道路检测、医疗影像诊断、工业遥感与生态监测等多个实际场景。
+RefConv图片
+
+FalconNet
+Factorization for the Light-weight ConvNets
+你帮我根据我论文的Abstract，像之前的工作介绍一样简洁有力的总结highlight几个关键点，避免过多细节：
+Abstract. Designing light-weight CNN models with little parameters
+and Flops is a prominent research concern. However, three significant is-
+sues persist in the current light-weight CNNs: i) the lack of architectural
+consistency leads to redundancy and hindered capacity comparison, as
+well as the ambiguity in causation between architectural choices and per-
+formance enhancement; ii) the utilization of a single-branch depth-wise
+convolution compromises the model representational capacity; iii) the
+depth-wise convolutions account for large proportions of parameters and
+Flops, while lacking efficient method to make them light-weight. To ad-
+dress these issues, we factorize the four vital components of light-weight
+CNNs from coarse to fine and redesign them: i) we design a light-weight
+overall architecture termed LightNet, which obtains better performance
+by simply implementing the basic blocks of other light-weight CNNs; ii)
+we abstract a Meta Light Block, which consists of spatial operator and
+channel operator and uniformly describes current basic blocks; iii) we
+raise RepSO which constructs multiple spatial operator branches to en-
+hance the representational ability; iv) we raise the concept of receptive
+range, guided by which we raise RefCO to sparsely factorize the chan-
+nel operator. Based on above four vital components, we raise a novel
+light-weight CNN model termed as FalconNet. Experimental results val-
+idate that FalconNet can achieve higher accuracy with lower number of
+parameters and Flops compared to existing light-weight CNNs.
+FalconNet图片
+
 
 ## 执行记录（2026-10-06）
 
@@ -50,10 +108,10 @@ TAPO图
 - [x] LLM Reinforcement Learning / 大模型强化学习下按 RIPO → GPPO → TAPO 排列，每项包含副标题、三条贡献与原始配图；正文按本文件提供的内容编写及翻译。
 - [x] RIPO 的 Twitter、微信推文、OpenReview 论文、Blog 四个链接完整保留并在新标签页打开；默认无下划线，悬停或键盘聚焦时显示提示。GPPO / TAPO 未添加未提供的外部链接。
 - [x] 三张配图保持原始像素与比例，可点击打开原图。
-- [x] Implicit Neural Representation / 隐式神经表示与 Neural Architecture Design / 神经架构设计的板块已建立；具体研究内容留待后续，不生成虚构论文。
+- [x] Implicit Neural Representation / 隐式神经表示与 Neural Architecture Design / 神经架构设计的板块已建立；现已根据用户补充的内容填入五项工作。
 - [x] 在 1440、1024、768、390px 宽度检查中英文、标题层级、9 条贡献、3 张图片、4 个 RIPO 链接、字体现有基准及横向溢出；Intro / About / Projects 正文保持不变。
 
-第 5、6 项尚未勾选，是因为具体研究工作尚待提供；当前版式与板块已就绪。
+第 5、6 项的工作内容现已补充并接入，已勾选。
 
 ## 后续标题调整
 
@@ -61,3 +119,15 @@ TAPO图
 - [x] GPPO 标题改为 `GPPO: Generalized Proximal Policy Optimization` / `GPPO：广义近段策略优化`，中文正文的方法名同步。
 - [x] TAPO 标题改为 `TAPO: Trajectory-Aware Policy Optimization` / `TAPO：轨迹感知策略优化`。
 - [x] 三项副标题删去重复的方法全称，保留各自的研究问题描述；中英文同步。
+
+## INR / NAS 补全与标题层次（2026-10-06）
+
+- [x] RIPO 标题后追加 `(ICML 2026)`；按用户明确年份修正原清单中的 `20246` 笔误。
+- [x] 完成 BN-INR、Norm-INR、Split-Layer、RefConv、FalconNet 的中英文介绍；BN-INR 标注 CVPR 2024，Norm-INR 标注 TPAMI / SCI Q1 Top，Split-Layer 标注 AAAI 2026，RefConv 标注 TNNLS / SCI Q1 Top。
+- [x] FalconNet 按所提供摘要提炼三项 highlight：统一轻量架构设计、增强表征能力、更高准确率与更低参数/FLOPs；未添加摘要中没有的实验数值或会议年份。
+- [x] 学术影响段落保留学者姓名与技术认可的核心信息，压缩长头衔列表以适应网页阅读。
+- [x] BN 两图并排；Split-Layer 两图并排并按宽高比平衡列宽；FalconNet 第一图通栏，下方第二、第三图并排。
+- [x] 所有九张新增科研图均保留原始 PNG，可点击查看；网页加载像素一致的无损 WebP，未改动样本、数据或公式。
+- [x] 两个项目与八项论文标题统一增加浅蓝色高亮条、深蓝侧线；名称、发表信息和已有链接位于条内，副标题与正文位于条外。
+- [x] 已在 1440、1024、768、390px 下检查双语内容、10 个标题条、12 张研究配图、BN/SL 同排、FalconNet 三图布局、链接与无横向溢出。
+- [ ] 可选的 AI 结构图重绘未完成：内置 imagegen 两次返回无关照片，结果均已拒绝；本版保留科研原图与其数据，未使用不可靠的生成图替换。
