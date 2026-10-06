@@ -1893,6 +1893,7 @@ html[data-language="zh"] .lang-en {
 
 .research-overview {
   margin: 24px 0 56px;
+  color: #173b76;
 }
 
 .research-contributions {
@@ -1916,6 +1917,11 @@ html[data-language="zh"] .lang-en {
 .research-contributions strong {
   color: var(--portfolio-ink);
   font-weight: 650;
+}
+
+.research-overview strong,
+.research-overview li::marker {
+  color: inherit;
 }
 
 .research-topic {
@@ -2367,7 +2373,7 @@ html[data-language="zh"] .portfolio-about .bilingual-stack > .lang-zh {
 .projects-intro {
   margin: 0 0 52px;
   max-width: 1100px;
-  color: #4a5a6a;
+  color: #173b76;
   font-size: 22px;
   line-height: 1.65;
   text-wrap: pretty;
