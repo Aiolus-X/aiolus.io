@@ -1,4 +1,5 @@
 import { isMainLocation, mainUrl } from "./routing.mjs";
+import { hydrateViewAssets } from "./media.mjs";
 
 (() => {
   "use strict";
@@ -74,6 +75,7 @@ import { isMainLocation, mainUrl } from "./routing.mjs";
 
   function showMain(animate = false) {
     clearTransitionTimers();
+    hydrateViewAssets(site);
     transitionStarted = true;
     transitionStart = performance.now();
     document.documentElement.classList.toggle("direct-main", !animate);
@@ -103,6 +105,7 @@ import { isMainLocation, mainUrl } from "./routing.mjs";
 
   function showIntro() {
     clearTransitionTimers();
+    hydrateViewAssets(intro);
     transitionStarted = false;
     document.documentElement.classList.remove("direct-main");
     intro.classList.remove("is-entering", "is-complete");

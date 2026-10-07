@@ -1,0 +1,97 @@
+{
+  "logo.png": [
+    {
+      "src": "assets/optimized/logo-mask.8aed32645fc6.webp",
+      "width": 954,
+      "height": 442,
+      "bytes": 68950,
+      "lossless": true
+    }
+  ],
+  "aiolus.png": [
+    {
+      "src": "assets/optimized/wordmark-mask.dcf4978ed3af.webp",
+      "width": 2378,
+      "height": 286,
+      "bytes": 117316,
+      "lossless": true
+    }
+  ],
+  "assets/aiolus-executive-hairstyle-v2.png": [
+    {
+      "src": "assets/optimized/portrait-v2-480.1b337b79f727.webp",
+      "width": 480,
+      "height": 720,
+      "bytes": 19108,
+      "lossless": false
+    },
+    {
+      "src": "assets/optimized/portrait-v2-768.9a4a5e1c9fea.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 39986,
+      "lossless": false
+    },
+    {
+      "src": "assets/optimized/portrait-v2-1024.480908e9ab11.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 64978,
+      "lossless": false
+    }
+  ],
+  "assets/kernelagent-loop.png": [
+    {
+      "src": "assets/optimized/kernelagent-loop.299d7d496af5.webp",
+      "width": 2860,
+      "height": 768,
+      "bytes": 468554,
+      "lossless": true
+    }
+  ],
+  "assets/kernelagent-scaling.png": [
+    {
+      "src": "assets/optimized/kernelagent-scaling.7c11c91715b6.webp",
+      "width": 2660,
+      "height": 1230,
+      "bytes": 722938,
+      "lossless": true
+    }
+  ],
+  "assets/project-refresh/kernelagent-performance-branded-v2.png": [
+    {
+      "src": "assets/optimized/kernelagent-performance-branded-v2.4f76d9adf410.webp",
+      "width": 3803,
+      "height": 1460,
+      "bytes": 179818,
+      "lossless": true
+    }
+  ],
+  "assets/RIPO.PNG": [
+    {
+      "src": "assets/optimized/ripo.07744bb6add9.webp",
+      "width": 1280,
+      "height": 698,
+      "bytes": 179844,
+      "lossless": true
+    }
+  ],
+  "assets/GPPO.png": [
+    {
+      "src": "assets/optimized/gppo.bce82b393406.webp",
+      "width": 2848,
+      "height": 1118,
+      "bytes": 659034,
+      "lossless": true
+    }
+  ],
+  "assets/TAPO.png": [
+    {
+      "src": "assets/optimized/tapo.516870ec7611.webp",
+      "width": 2498,
+      "height": 862,
+      "bytes": 429070,
+      "lossless": true
+    }
+  ]
+}

@@ -28,6 +28,14 @@ Run the route regression tests with `node --test tests/*.test.mjs`. They also ru
 - `node scripts/build-site.mjs` recreates the disposable `dist/` directory from tracked site entry files and tracked image/font assets. Untracked portrait previews, authoring notes, scripts, tests, repository metadata, and credential files are excluded. Add an approved asset to Git before publishing it.
 - `404.html` gives unknown paths a real 404 response instead of falling back to the intro page.
 
+## Mobile loading
+
+- `media.mjs` activates the portrait only when the main view opens, and the planet/intro wordmark only when the intro opens. The early image preloads follow the same view selection.
+- The portrait has 480/768/1024px WebP variants (about 19–65 KB), selected with responsive image hints. The original PNG and lossless copy are retained. Branding and six PNG research/project figures use pixel-identical lossless WebP copies; links still open the original figures.
+- Optimized image filenames include their content hash. `_headers` gives only those files immutable caching; changing an image produces a new URL, so updates do not get stuck behind the cache.
+- To regenerate image copies locally, install Pillow and run `python3 scripts/optimize-images.py`, then update the references in `index.html` using `assets/optimized/manifest.json`. Commit the generated variants and manifest. CI checks the file hashes, portrait byte budgets, preload selection, and deferred-loading behavior.
+- `/main` keeps its existing static entry, but its redirect is inline and does not wait for a JavaScript module request.
+
 ## Structure
 
 - `index.html` — site content and semantic structure

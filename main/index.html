@@ -4,11 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Aiolus - Welcome to the Era of Aiolution!</title>
-    <script type="module">
-      import { mainEntryUrl } from "../routing.mjs";
-
-      const baseUrl = new URL("../", window.location.href);
-      window.location.replace(mainEntryUrl(window.location.href, baseUrl));
+    <script>
+      // Keep this small redirect inline so opening /main needs no module fetch.
+      const target = new URL("../", window.location.href);
+      target.search = window.location.search;
+      target.searchParams.set("_aiolus_entry", "main");
+      target.hash = window.location.hash;
+      window.location.replace(target);
     </script>
   </head>
   <body>
