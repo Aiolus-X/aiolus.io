@@ -5,3 +5,5 @@ secondpage.png
 # Local development artifacts.
 *.log
 .DS_Store
+/dist/
+/.wrangler/

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { MAIN_ENTRY_PARAM, isMainLocation, mainEntryUrl, mainUrl } from "../routing.mjs";
 
-for (const base of ["https://aiolus-x.github.io/aiolus.io/", "http://localhost:8000/"]) {
+for (const base of ["https://aiolus.io/", "https://aiolus-x.github.io/aiolus.io/", "http://localhost:8000/"]) {
   test(`${base}: intro remains at the root`, () => {
     assert.equal(isMainLocation(base, base), false);
     assert.equal(isMainLocation(`${base}?v=preview`, base), false);

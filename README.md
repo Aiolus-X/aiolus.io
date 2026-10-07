@@ -1,6 +1,6 @@
 # Aiolus personal website
 
-A dependency-free personal research website designed for GitHub Pages.
+A dependency-free personal research website published on Cloudflare Pages at <https://aiolus.io>.
 
 ## Preview locally
 
@@ -14,10 +14,18 @@ Open <http://localhost:8000>.
 
 - `/` is the animated introduction; entering it by click, wheel, swipe, or keyboard adds `/main` to browser history.
 - `/main` opens the biography, projects, and research directly. The logo returns to `/main` without an `#about` suffix. Section navigation uses `/main#projects` and `/main#research`.
-- Direct visits and refreshes are supported by `main/index.html`, a small static entry that redirects through the shared `index.html` using a private query marker. `app.js` removes that marker with `replaceState`; there is no duplicated page content or custom 404 handler.
-- Paths are derived from the app's URL, so both GitHub Pages project paths (`/aiolus.io/main`) and local root hosting work. Query parameters and section links survive direct visits. Back/Forward switches between the intro and main view, including interrupted entry animations.
+- Direct visits and refreshes are supported by `main/index.html`, a small static entry that redirects through the shared `index.html` using a private query marker. `app.js` removes that marker with `replaceState`; there is no duplicated page content or 404-based routing.
+- Paths are derived from the app's URL, so the production domain (`https://aiolus.io/main`), legacy GitHub Pages project paths (`/aiolus.io/main`), and local root hosting work. Query parameters and section links survive direct visits. Back/Forward switches between the intro and main view, including interrupted entry animations.
 
 Run the route regression tests with `node --test tests/*.test.mjs`. They also run in GitHub Actions on pushes and pull requests.
+
+## Production deployment
+
+- Host: Cloudflare Pages project `aiolus-io`, production branch `main`, custom domain `aiolus.io`.
+- `.github/workflows/deploy-cloudflare.yml` tests, builds, and publishes on each push to `main`; it also supports manual dispatch. GitHub stores the source; GitHub Pages is no longer required, so the repository can remain private while the website stays public.
+- Deployment credentials live only in GitHub Actions secrets: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. Do not commit tokens or place them in public files.
+- `node scripts/build-site.mjs` recreates the disposable `dist/` directory from tracked site entry files and tracked image/font assets. Untracked portrait previews, authoring notes, scripts, tests, repository metadata, and credential files are excluded. Add an approved asset to Git before publishing it.
+- `404.html` gives unknown paths a real 404 response instead of falling back to the intro page.
 
 ## Structure
 
