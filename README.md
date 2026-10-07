@@ -22,6 +22,7 @@ Run the route regression tests with `node --test tests/*.test.mjs`. They also ru
 ## Production deployment
 
 - Host: Cloudflare Pages project `aiolus-io`, production branch `main`, custom domain `aiolus.io`.
+- The GitHub source repository is private. The public site uses `https://aiolus.io/` for the introduction and `https://aiolus.io/main` for the main content.
 - `.github/workflows/deploy-cloudflare.yml` tests, builds, and publishes on each push to `main`; it also supports manual dispatch. GitHub stores the source; GitHub Pages is no longer required, so the repository can remain private while the website stays public.
 - Deployment credentials live only in GitHub Actions secrets: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. Do not commit tokens or place them in public files.
 - `node scripts/build-site.mjs` recreates the disposable `dist/` directory from tracked site entry files and tracked image/font assets. Untracked portrait previews, authoring notes, scripts, tests, repository metadata, and credential files are excluded. Add an approved asset to Git before publishing it.

@@ -147,3 +147,12 @@ FalconNet图片
 - [x] 进入主内容后使用 `/aiolus.io/main`，左上角 Logo 返回同一地址；中英文共用路径，保留章节锚点。
 - [x] 增加 GitHub Pages 静态入口，支持直接访问、刷新与浏览器前进／后退；不复制正文，不依赖 404 页面。
 - [x] 新增 12 项路由单元测试并配置 GitHub Actions；本地浏览器检查项目子路径与根路径、桌面／手机、所有进入方式、Logo／章节导航、刷新、双语及动画中途后退，无脚本错误或资源 404。
+
+## 自定义域名与私有仓库（2026-10-07）
+
+- [x] 创建 Cloudflare Pages 项目 `aiolus-io`，将当前线上版本迁移至 Cloudflare。
+- [x] 绑定 `aiolus.io`，配置指向 `aiolus-io.pages.dev` 的 DNS；域名验证和 HTTPS 均已激活。
+- [x] 新地址为 `https://aiolus.io/` 和 `https://aiolus.io/main`；验证桌面、手机、刷新、头像与中英文切换。
+- [x] 配置 GitHub Actions 自动部署，凭证仅保存在 GitHub Actions Secrets；24 项路由与部署边界测试通过。
+- [x] 部署包仅包含受版本管理的网页文件及图片／字体，排除修改笔记、仓库元数据、凭证及未发布预览。
+- [x] GitHub 仓库 `Aiolus-X/aiolus.io` 已设为 private，并经 API 回读确认。
