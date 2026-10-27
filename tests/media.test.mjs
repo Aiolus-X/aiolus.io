@@ -116,6 +116,19 @@ test("scientific figures retain original links and only use lossless web copies"
   }
 });
 
+test("GeneAgent is the third project after FLEX and presents the full genomic system", () => {
+  const projectSection = html.slice(html.indexOf('<section id="projects"'), html.indexOf('<section id="research"'));
+  const flexIndex = projectSection.indexOf('aria-labelledby="flex-title"');
+  const geneIndex = projectSection.indexOf('aria-labelledby="geneagent-title"');
+  assert.ok(flexIndex >= 0 && geneIndex > flexIndex);
+  assert.match(projectSection, /id="geneagent-title">GeneAgent<\/h3>/);
+  assert.match(projectSection, /FASTQ|临床基因组智能系统/);
+  assert.match(projectSection, /assets\/geneagent-pipeline-v1\.webp/);
+  assert.match(projectSection, /assets\/geneagent-pipeline-v1\.png/);
+  assert.equal(fs.existsSync(path.join(root, "assets/geneagent-pipeline-v1.png")), true);
+  assert.equal(fs.existsSync(path.join(root, "assets/geneagent-pipeline-v1.webp")), true);
+});
+
 test("immutable caching is limited to content-addressed images", () => {
   const headers = fs.readFileSync(path.join(root, "_headers"), "utf8");
   assert.match(headers, /\/assets\/optimized\/\*/);
