@@ -7,3 +7,7 @@ secondpage.png
 .DS_Store
 /dist/
 /.wrangler/
+/.dev.vars
+/.dev.vars.*
+/.env
+/.env.*

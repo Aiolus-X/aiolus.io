@@ -6,6 +6,7 @@ import { fileURLToPath } from "node:url";
 export const entryFiles = [
   "index.html", "main/index.html", "404.html", "app.js", "routing.mjs",
   "styles.css", "logo.png", "aiolus.png", "media.mjs", "_headers",
+  "diary.html", "diary.mjs", "diary.css", "diary-auth.mjs", "diary-auth.css",
 ];
 const assetExtensions = new Set([".png", ".jpg", ".jpeg", ".webp", ".avif", ".gif", ".svg", ".ico", ".woff", ".woff2", ".ttf", ".otf"]);
 

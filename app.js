@@ -15,6 +15,19 @@ import { hydrateViewAssets } from "./media.mjs";
   const siteLogo = document.querySelector(".site-logo");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const baseUrl = new URL("./", import.meta.url);
+  let diaryOpening = false;
+  document.querySelector('#diary-link')?.addEventListener('click', async event => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (diaryOpening) return;
+    diaryOpening = true;
+    try {
+      const { diarySession, unlockDiary } = await import('./diary-auth.mjs');
+      let authenticated = false;
+      try { authenticated = await diarySession(); } catch { /* Login dialog displays service errors. */ }
+      if (authenticated || await unlockDiary(document.documentElement.dataset.language)) window.location.assign('/diary');
+    } finally { diaryOpening = false; }
+  });
 
   let transitionStarted = false;
   let transitionStart = 0;

@@ -20,13 +20,13 @@ function fixture(t) {
 
 test("deployment includes tracked runtime assets, not private source or untracked previews", (t) => {
   const { root, write, track } = fixture(t);
-  for (const name of ["assets/RIPO.PNG", "assets/fonts/site.woff2", "assets/icons.svg", "README.md", "assets/photo.prompt.md", "assets/results.json", ".env", ".github/workflows/deploy.yml", "tests/example.mjs"]) write(name);
+  for (const name of ["assets/RIPO.PNG", "assets/fonts/site.woff2", "assets/icons.svg", "README.md", "assets/photo.prompt.md", "assets/results.json", ".env", ".dev.vars", "server/diary.mjs", "migrations/0001_diary.sql", "functions/api/diary/[[path]].js", "wrangler.toml", ".github/workflows/deploy.yml", "tests/example.mjs"]) write(name);
   track();
   write("assets/unpublished-preview.png");
   const { output, files } = buildSite(root);
   assert.deepEqual(files, [...entryFiles, "assets/RIPO.PNG", "assets/fonts/site.woff2", "assets/icons.svg"].sort());
   for (const name of files) assert.equal(fs.readFileSync(path.join(output, name), "utf8"), name);
-  for (const name of [".env", ".git/config", "README.md", "assets/photo.prompt.md", "assets/results.json", "assets/unpublished-preview.png", ".github", "tests"]) {
+  for (const name of [".env", ".dev.vars", "server", "functions", "migrations", "wrangler.toml", ".git/config", "README.md", "assets/photo.prompt.md", "assets/results.json", "assets/unpublished-preview.png", ".github", "tests"]) {
     assert.equal(fs.existsSync(path.join(output, name)), false, name);
   }
 });

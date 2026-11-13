@@ -1,0 +1,13 @@
+name = "aiolus-io"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-10-01"
+
+[vars]
+DIARY_ORIGIN = "https://aiolus.io"
+DIARY_GITHUB_REPO = "Aiolus-X/Daily"
+
+[[d1_databases]]
+binding = "DIARY_DB"
+database_name = "aiolus-private-diary"
+database_id = "ceaa21bc-2d4f-417a-9d1c-bc5c736fe48f"
+migrations_dir = "migrations"

@@ -1,0 +1,13 @@
+.diary-lock { width: min(400px, calc(100vw - 48px)); padding: 32px; border: 1px solid #dce5ef; border-radius: 16px; background: #fff; color: #13253b; box-shadow: 0 24px 100px #07172d33; font: 16px/1.6 system-ui, sans-serif; }
+.diary-lock::backdrop { background: #10233b66; backdrop-filter: blur(5px); }
+.diary-lock * { box-sizing: border-box; }
+.diary-lock__eyebrow { color: #55708b; font-size: 11px; letter-spacing: .18em; }
+.diary-lock h2 { margin: 12px 0 24px; font-size: 26px; font-weight: 600; letter-spacing: -.03em; line-height: 1.3; }
+.diary-lock label { display: grid; gap: 8px; }
+.diary-lock input { width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid #bdcada; border-radius: 7px; font: inherit; background: #f9fbfe; color: #13253b; }
+.diary-lock input:focus { outline: 2px solid #346bbb; outline-offset: 2px; }
+.diary-lock__error { min-height: 26px; margin: 12px 0; color: #a42f40; font-size: 14px; }
+.diary-lock__buttons { display: flex; gap: 12px; justify-content: flex-end; }
+.diary-lock button { min-height: 44px; padding: 9px 18px; border: 0; border-radius: 7px; background: #173b76; color: white; cursor: pointer; font: inherit; }
+.diary-lock .diary-lock__cancel { color: #485c73; background: #edf2f8; }
+.diary-lock button:disabled { opacity: .6; cursor: wait; }

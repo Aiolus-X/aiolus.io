@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-language="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Diary — Aiolus</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon-aiolus.svg?v=2" />
+    <link rel="stylesheet" href="diary.css?v=20261113" />
+    <script type="module" src="diary.mjs?v=20261113"></script>
+  </head>
+  <body>
+    <header class="journal-header">
+      <a class="journal-brand" href="/main" aria-label="Aiolus home"><svg viewBox="0 0 954 442" aria-hidden="true"><defs><mask id="journal-logo-mask" maskUnits="userSpaceOnUse" style="mask-type:luminance"><image href="assets/optimized/logo-mask.8aed32645fc6.webp" width="954" height="442" /></mask></defs><rect width="954" height="442" fill="currentColor" mask="url(#journal-logo-mask)" /></svg><span>AIOLUS</span></a>
+      <nav aria-label="Primary navigation"><a href="/main#projects" data-i18n="projects">Projects</a><a href="/main#research" data-i18n="research">Research</a><a href="/main#publications" data-i18n="publications">Publications</a><a href="/main#blogs" data-i18n="blogs">Blogs</a><a href="/diary" aria-current="page" data-i18n="diary">Diary</a></nav>
+      <button id="journal-language" type="button" aria-label="Switch language">中</button>
+    </header>
+    <main class="journal-shell">
+      <div class="journal-heading"><div><p class="journal-eyebrow">PRIVATE JOURNAL</p><h1 data-i18n="diary">Diary</h1><p class="journal-intro" data-i18n="intro">A place for the days, thoughts, and little things.</p></div><button id="logout" class="text-button" hidden data-i18n="logout">Lock diary</button></div>
+      <p id="journal-message" role="status" aria-live="polite"></p>
+      <section id="locked-view"><p data-i18n="locked">Only you can read and write here.</p><button class="primary-button" id="unlock" data-i18n="unlock">Unlock diary</button></section>
+      <section id="journal-content" hidden aria-label="Diary entries">
+        <button id="new-entry" class="new-entry"><span aria-hidden="true">＋</span><span data-i18n="new">Write a new entry</span></button>
+        <div id="editor-host"></div>
+        <div class="journal-meta"><span data-i18n="order">Newest diary date first</span><div><span id="backup-status"></span><button id="retry-backup" class="text-button" hidden data-i18n="retry">Retry backup</button></div></div>
+        <div id="entries"></div>
+        <p id="empty" class="journal-empty" hidden data-i18n="empty">Nothing here yet. Start with today.</p>
+        <button id="load-more" class="text-button" hidden data-i18n="more">Load more</button>
+      </section>
+      <footer class="journal-footer" data-i18n="privacy">Saved privately in the cloud · Backed up to your private Daily repository</footer>
+    </main>
+    <dialog id="photo-viewer"><button type="button" aria-label="Close image">×</button><img alt="Diary photo" /></dialog>
+    <noscript>This private journal requires JavaScript.</noscript>
+  </body>
+</html>
