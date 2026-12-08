@@ -31,7 +31,7 @@ Run the route regression tests with `node --test tests/*.test.mjs`. They also ru
 ## Mobile loading
 
 - `media.mjs` activates the portrait only when the main view opens, and the planet/intro wordmark only when the intro opens. The early image preloads follow the same view selection.
-- The portrait has 480/768/1024px WebP variants (about 19–65 KB), selected with responsive image hints. The original PNG and lossless copy are retained. Branding and six PNG research/project figures use pixel-identical lossless WebP copies; links still open the original figures.
+- The portrait has 480/768/912px WebP variants (about 26–60 KB), selected with responsive image hints and preserving the original aspect ratio. The supplied JPEG is retained at `assets/aiolus-new.jpg`. Branding and six PNG research/project figures use pixel-identical lossless WebP copies; links still open the original figures.
 - Optimized image filenames include their content hash. `_headers` gives only those files immutable caching; changing an image produces a new URL, so updates do not get stuck behind the cache.
 - To regenerate image copies locally, install Pillow and run `python3 scripts/optimize-images.py`, then update the references in `index.html` using `assets/optimized/manifest.json`. Commit the generated variants and manifest. CI checks the file hashes, portrait byte budgets, preload selection, and deferred-loading behavior.
 - `/main` keeps its existing static entry, but its redirect is inline and does not wait for a JavaScript module request.

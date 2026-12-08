@@ -2190,7 +2190,7 @@ html[data-language="zh"] .lang-en {
 .portfolio-about {
   --profile-royal-blue: #173b96;
   display: grid;
-  /* Keep the full 2:3 portrait approximately 576px tall on desktop. */
+  /* Keep the portrait 392px wide on desktop at its natural aspect ratio. */
   grid-template-columns: 392px minmax(0, 1fr);
   column-gap: clamp(28px, 3.5vw, 48px);
   row-gap: 24px;

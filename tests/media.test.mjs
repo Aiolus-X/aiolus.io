@@ -102,14 +102,14 @@ test("optimized assets exist, match their immutable content hashes, and respect 
       assert.ok(html.includes(variant.src), variant.src);
     }
   }
-  const portraits = manifest["assets/aiolus-executive-hairstyle-v2.png"];
-  assert.deepEqual(portraits.map((v) => v.width), [480, 768, 1024]);
-  assert.ok(portraits.every((v) => v.width / v.height === 2 / 3 && v.bytes < 100_000));
+  const portraits = manifest["assets/aiolus-new.jpg"];
+  assert.deepEqual(portraits.map((v) => v.width), [480, 768, 912]);
+  assert.ok(portraits.every((v) => Math.abs(v.height - v.width * 1153 / 912) <= 0.5 && v.bytes < 100_000));
 });
 
 test("scientific figures retain original links and only use lossless web copies", () => {
   for (const [original, variants] of Object.entries(manifest)) {
-    if (!original.startsWith("assets/") || original.includes("hairstyle")) continue;
+    if (!original.startsWith("assets/") || original === "assets/aiolus-new.jpg") continue;
     assert.ok(variants.every((v) => v.lossless));
     assert.ok(html.includes(`href="${original}"`));
     assert.ok(fs.existsSync(path.join(root, original)));

@@ -17,26 +17,26 @@
       "lossless": true
     }
   ],
-  "assets/aiolus-executive-hairstyle-v2.png": [
+  "assets/aiolus-new.jpg": [
     {
-      "src": "assets/optimized/portrait-v2-480.1b337b79f727.webp",
+      "src": "assets/optimized/portrait-v3-480.439397b8033d.webp",
       "width": 480,
-      "height": 720,
-      "bytes": 19108,
+      "height": 607,
+      "bytes": 26862,
       "lossless": false
     },
     {
-      "src": "assets/optimized/portrait-v2-768.9a4a5e1c9fea.webp",
+      "src": "assets/optimized/portrait-v3-768.a7b6604e7c79.webp",
       "width": 768,
-      "height": 1152,
-      "bytes": 39986,
+      "height": 971,
+      "bytes": 48594,
       "lossless": false
     },
     {
-      "src": "assets/optimized/portrait-v2-1024.480908e9ab11.webp",
-      "width": 1024,
-      "height": 1536,
-      "bytes": 64978,
+      "src": "assets/optimized/portrait-v3-912.047a144cd6d7.webp",
+      "width": 912,
+      "height": 1153,
+      "bytes": 61876,
       "lossless": false
     }
   ],

@@ -36,12 +36,12 @@ def main():
     for source, stem in [("logo.png", "logo-mask"), ("aiolus.png", "wordmark-mask")]:
         with Image.open(ROOT / source) as image:
             manifest[source] = [encode(image, stem)]
-    source = "assets/aiolus-executive-hairstyle-v2.png"
+    source = "assets/aiolus-new.jpg"
     with Image.open(ROOT / source) as image:
         image = image.convert("RGB")
         manifest[source] = [
-            encode(image.resize((width, width * 3 // 2), Image.Resampling.LANCZOS), f"portrait-v2-{width}", lossless=False)
-            for width in (480, 768, 1024)
+            encode(image.resize((width, round(width * image.height / image.width)), Image.Resampling.LANCZOS), f"portrait-v3-{width}", lossless=False)
+            for width in (480, 768, image.width)
         ]
     for source in [
         "assets/kernelagent-loop.png", "assets/kernelagent-scaling.png",
